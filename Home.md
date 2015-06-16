@@ -10,4 +10,4 @@ Sometimes you need scheduling, chat, reports, tracking, kanban and cloud access.
 
 ### What does "be" mean?
 
-`be` was named after it's purpose; a context-sensitive command-line session in which you "**be**come" an environment by simply saying "be in myproject".
+`be` was named after it's purpose; a context-sensitive command-line session in which you "**be**come" an environment by simply saying `be in myproject`.
