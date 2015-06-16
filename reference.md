@@ -1,16 +1,3 @@
-### Available Commands
-
-- [[be]]
-  - [[in]]
-  - [[new]]
-  - [[ls]]
-  - [[dump]]
-  - [[what]]
-  - [[update]]
-  - [[preset]]
-    - [[ls|preset-ls]]
-    - [[find|preset-find]]
-
 ### Extended Preset Access
 
 By default, `be` provides access to presets up to 40 times per hour. If you need more access than that, you'll need to provide `be` with a [GitHub username and token](https://github.com/settings/tokens).
