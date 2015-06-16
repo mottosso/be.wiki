@@ -10,7 +10,7 @@ Sometimes you need scheduling, chat, reports, tracking, kanban and cloud access.
 
 ### what does "be" mean?
 
-`be` was named after it's purpose; a task-sensitive command-line session in which you "**be**come" an environment fit for a particular task by simply saying `be in myproject`.
+`be` was named after it's purpose; a task-sensitive command-line session in which you "**be**come" an environment fit for a particular task by simply saying `be in myproject` and is pronounced "bee". That's right, just as you would expect.
 
 ### `be` inspiration
 
