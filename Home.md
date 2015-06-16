@@ -12,9 +12,17 @@ Sometimes you need scheduling, chat, reports, tracking, kanban and cloud access.
 
 `be` was named after it's purpose; a task-sensitive command-line session in which you "**be**come" an environment fit for a particular task by simply saying `be in myproject`.
 
+### `be` inspiration
+
+`be` was inspired by some of the tools I use.
+
+- the command-line interface was modelled by Docker
+- the preset database after Package Control for Sublime Text
+- the templating system after an open source project called Lucidity
+
 ### who are you?
 
-I'm Marcus. I've worked on a number of major productions in the film, commercial and games industry for years.
+I'm Marcus. I've worked on a number of major productions in the film, commercial and games industry for years. I also help build [pyblish](http://pyblish.com) which complements `be`.
 
 - [my company](http://abstractfactory.io)
 - [my linkedin](https://uk.linkedin.com/in/marcusottosson)
