@@ -21,9 +21,7 @@ $ be new ad --name nike
 "nike" created
 ```
 
-`new` is a subcommand of `be` which creates a given project based on a *preset*. We will take a closer look at presets a little later, but for now the only thing you need to know is that a project called "nike" has been created and is ready to be customised.
-
-The first time you start a project using a new preset, `be` to go look for it amongst [available presets online](https://github.com/abstractfactory/be-presets). The preset is then [[stored locally|preset]] so that you only ever have to find it once.
+`new` is a subcommand of `be` whos responsibility is to creates a project from a given *preset*. Presets offer an intuitive way of encapsulating a project configuration and share it with others. Since this is our first time using the preset `ad`, `be` will go ahead and download it for us from it's [available presets online](https://github.com/mottosso/be-presets).
 
 <br>
 <br>
