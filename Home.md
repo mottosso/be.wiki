@@ -16,9 +16,9 @@ Sometimes you need scheduling, chat, reports, tracking, kanban and cloud access.
 
 `be` was inspired by some of the tools I use.
 
-- the command-line interface was modelled after Docker
-- the preset database after Package Control for Sublime Text
-- the templating system after an open source project called Lucidity
+- the command-line interface was modelled after [Docker](https://www.docker.com/tryit/)
+- the preset database after [Package Control](https://packagecontrol.io/) for Sublime Text
+- the templating system after an open source project called [Lucidity](https://github.com/4degrees/lucidity)
 
 ### who are you?
 
