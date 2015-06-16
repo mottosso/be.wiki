@@ -10,3 +10,13 @@ $ export BE_GITHUB_API_TOKEN=0x4535061030xf0350gt03
 ```
 
 `be` will now use this token for any requests it makes for presets.
+
+### Custom Preset Directory
+
+`be` stores presets locally under `~/.be/presets`, but you can override this by storing an absolute path in the `BE_PRESETSDIR` environment variable.
+
+```bash
+$ export BE_PRESETSDIR=/server/be/presets
+```
+
+This way, presets can be shared amongst individual workstations across a network.
