@@ -100,3 +100,33 @@ type: The specified type
 cwd: The directory in which you called `be`
 user: The currently logged on user
 ```
+
+<br>
+<br>
+<br>
+
+### environment
+
+When entering a project, `be` does two things. One of which is to apply a number of environment variables to the current command-line session.
+
+```bash
+$ be dump
+ACTIVE=true
+DEVELOPMENTDIR=/projects/nike/shots/shot1/animat
+ion
+ITEM=shot1
+PROJECT=nike
+PROJECTROOT=/projects/nike
+PROJECTSROOT=/projects
+TYPE=animation
+```
+
+```yaml
+BE_PROJECT (str): Name of current project
+BE_ITEM (str): Name of current item
+BE_TYPE (str): Family of current item
+BE_DEVELOPMENTDIR (str): Absolute path to current development directory
+BE_PROJECTROOT (str): Absolute path to current project
+BE_PROJECTSROOT (str): Absolute path to where projects are located
+BE_ACTIVE (bool): In an active environment
+```
