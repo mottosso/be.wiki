@@ -1,7 +1,7 @@
 `be` builds upon the simple philosophy that rather than first creating content and *then* deciding how and where to store it, the decision is made up-front. Therefore, a typical use of `be` might looks something like this.
 
 ```bash
-$ be in nike/shot1/animation
+$ be in spiderman/shot1/animation
 ```
 
 At which point your environment and current working directory have been "set-up" according to the given "task" - in this case for **animation** on **shot1** for the project **nike**, ready for a follow-up command to launch your digital content creation application.
@@ -17,18 +17,24 @@ $ maya
 ### getting started
 
 ```bash
-$ be new ad --name nike
-"nike" created
+$ be new tutorial-project
+"evasive_cactus" created
 ```
 
 `new` is a subcommand of `be` whos responsibility is to creates a project from a given *preset*. Presets offer an intuitive way of encapsulating a project configuration and share it with others. Since this is our first time using the preset `ad`, `be` will go ahead and download it for us from it's [available presets online](https://github.com/mottosso/be-presets).
 
-Once complete, it will have created a new directory `nike` within your current working directory and copied over the preset for you to customise.
+Once complete, it will have created a new directory `evasive_cactus` within your current working directory and copied over the preset for you to customise.
 
 ```bash
-▾ nike/
+▾ evasive_cactus/
     templates.yaml
     inventory.yaml
+```
+
+Not given a particular name, `be` makes one up. Here's how you give it a specific name.
+
+```bash
+$ be new tutorial-project --name myproject
 ```
 
 <br>
