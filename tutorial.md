@@ -91,9 +91,12 @@ shot: "{cwd}/{project}/shots/{item}/{type}"
 shot: "/projects/nike/shots/shot1/animation"
 ```
 
-`be` also provides values for some additional tokens.
+These are the values `be` uses to fill the template in.
 
 ```yaml
+project: The specified project
+item: The specified item
+type: The specified type
 cwd: The directory in which you called `be`
 user: The currently logged on user
 ```
