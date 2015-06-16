@@ -11,3 +11,10 @@ Sometimes you need scheduling, chat, reports, tracking, kanban and cloud access.
 ### what does "be" mean?
 
 `be` was named after it's purpose; a task-sensitive command-line session in which you "**be**come" an environment fit for a particular task by simply saying `be in myproject`.
+
+### who are you?
+
+I'm Marcus. I've worked on a number of major productions in the film, commercial and games industry for years.
+
+- [my company](http://abstractfactory.io)
+- [my linkedin](https://uk.linkedin.com/in/marcusottosson)
