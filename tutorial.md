@@ -4,7 +4,7 @@
 $ be in nike/shot1/animation
 ```
 
-At which point your environment and current working directory have been "set-up" according to the given "task", in this case for **animation** on **shot1** for the project **nike**, ready for a follow-up command to launch your digital content creation application.
+At which point your environment and current working directory have been "set-up" according to the given "task" - in this case for **animation** on **shot1** for the project **nike**, ready for a follow-up command to launch your digital content creation application.
 
 ```bash
 $ maya
