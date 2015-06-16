@@ -15,7 +15,7 @@ $ be new ad --name nike
 
 `new` is a subcommand of `be` which creates a given project based on a preset. We will take a closer look at presets a little later, but for now the only thing you need to know is that a project called "nike" has been created and is ready to be customised.
 
-The first time you use a preset will cause `be` to go look for it amongst its available presets online. The preset is stored locally so that you only ever have to find it once.
+The first time you use a preset will cause `be` to go look for it amongst [available presets online](https://github.com/abstractfactory/be-presets). The preset is stored locally so that you only ever have to find it once.
 
 <br>
 <br>
