@@ -1,6 +1,12 @@
-`be` establishes an environment and directory structure by way of configuration files. Given an inventory and template, `be` is able to provide the currently running command-line session with information relevant to your current task.
+The typical use of `be` looks something like this.
 
-You can think of it this as the absolute beginning of anything you are thinking about making.
+```bash
+$ be in nike/shot1/animation
+```
+
+At which point your environment and current working directory have been set-up according to the given context, in this case for `animation` on `shot1` for the project `nike`.
+
+Let's have a look at how to get started.
 
 <br>
 <br>
@@ -13,7 +19,7 @@ $ be new ad --name nike
 "nike" created
 ```
 
-`new` is a subcommand of `be` which creates a given project based on a preset. We will take a closer look at presets a little later, but for now the only thing you need to know is that a project called "nike" has been created and is ready to be customised.
+`new` is a subcommand of `be` which creates a given project based on a *preset*. We will take a closer look at presets a little later, but for now the only thing you need to know is that a project called "nike" has been created and is ready to be customised.
 
 The first time you use a preset will cause `be` to go look for it amongst [available presets online](https://github.com/abstractfactory/be-presets). The preset is stored locally so that you only ever have to find it once.
 
@@ -23,7 +29,7 @@ The first time you use a preset will cause `be` to go look for it amongst [avail
 
 ### customising
 
-Any project must contain at least two configuration files - an inventory and template. The inventory contains all items, often called assets, that are to be part of the project and the template specifies their directory layout.
+`be` establishes an environment and directory structure by way of configuration files and any new project must contain at least two of them - an inventory and a template. The inventory contains all items, often referred to as "assets", that are to be part of the project and the template specifies their directory layout.
 
 **inventory.yaml**
 
