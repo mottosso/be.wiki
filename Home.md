@@ -8,6 +8,7 @@ It values:
 
 - simplicity over complexity
 - maintainability over performance
+- KISS
 
 ### why `be`?
 
