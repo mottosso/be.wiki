@@ -1,10 +1,14 @@
-The typical use of `be` looks something like this.
+`be` builds upon the simple philosophy that rather than first creating content and *then* deciding how and where to store it, the decision is made up-front. Therefore, a typical use of `be` might looks something like this.
 
 ```bash
 $ be in nike/shot1/animation
 ```
 
-At which point your environment and current working directory have been set-up according to the given context, in this case for **animation** on **shot1** for the project **nike**.
+At which point your environment and current working directory have been set-up according to the given context, in this case for **animation** on **shot1** for the project **nike**, ready for a follow-up command to launch your digital content creation application.
+
+```bash
+$ maya
+```
 
 <br>
 <br>
