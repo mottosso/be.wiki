@@ -4,6 +4,10 @@
 
 Sometimes you need scheduling, chat, reports, tracking, kanban and cloud access. And sometimes all you need are the basics. `be` is an open-source, cross-platform and minimal asset management system for creative projects powered by the command-line.
 
+Some values of `be`.
+
+- Simple is better than complex
+
 ### why `be`?
 
 `be` was born out of frustration from coordinating the often disjointed project configuration settings so common in high-end commercial, games and feature film production. I wanted something simple, something nimble enough to share and discuss with others, yet powerful enough to fit any task.
