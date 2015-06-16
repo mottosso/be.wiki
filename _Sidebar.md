@@ -7,7 +7,7 @@
 - [[preset]]
 - [[reference]]
 
-**command-line**
+**commands**
 
 - [[be]]
   - [[in]]
