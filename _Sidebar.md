@@ -3,6 +3,7 @@
 **table of contents**
 
 - [[home]]
+- [[install]]
 - [[tutorial]]
 - [[preset]]
 - [[reference]]
