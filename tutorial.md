@@ -23,17 +23,27 @@ $ be new ad --name nike
 
 `new` is a subcommand of `be` whos responsibility is to creates a project from a given *preset*. Presets offer an intuitive way of encapsulating a project configuration and share it with others. Since this is our first time using the preset `ad`, `be` will go ahead and download it for us from it's [available presets online](https://github.com/mottosso/be-presets).
 
+Once complete, it will have created a new directory `nike` within your current working directory and copied over the preset for you to customise.
+
+```bash
+▾ nike/
+    templates.yaml
+    inventory.yaml
+```
+
 <br>
 <br>
 <br>
 
-### customising
+### project configuration
 
-`be` establishes an environment and directory structure by way of configuration files and any new project must contain at least two of them - an inventory and a template. The inventory contains all items, often referred to as "assets", that are to be part of the project and the template specifies their directory layout.
+These two files are the absolute minimum for any project. The inventory represents all items - also known as "assets" - that are part of a project whereas the template specifies their directory layout on disk.
 
-**inventory.yaml**
+Let's have a look inside `inventory.yaml`.
 
-```yaml
+```bash
+$ cd nike
+$ cat inventory.yaml
 asset:
 - myasset
 
@@ -42,30 +52,43 @@ shot:
 - shot2
 ```
 
-Inside your `inventory.yaml` you will find that there are already a few items defined. Adjust these to your liking. The top-most items, `asset` and `shot` in this case, are their corresponding templates.
+The preset comes with a few items already defined. Feel free to adjust these to your liking. The top-most keys, `asset` and `shot`, specify which "template" an item adheres to.
 
-**templates.yaml**
 
-```yaml
+```bash
+$ cat templates.yaml
 asset: "{cwd}/{project}/assets/{item}/{type}"
-shot: "{cwd}/{project}/shots/{item}"
+shot: "{cwd}/{project}/shots/{item}/{type}"
 ```
 
-This cryptic mess is called "templates". Each "token" - i.e. the string within curly-brackets `{` and `}` - are special keywords to `be`. `be` assigns values to each token and together they form a context-sensitive directory layout for any of the items in your inventory.
+Each item is then matched to a corresponding template. A template is a string of "tokens" - that is, a name surrounded by curly-brackets `{` and `}`. Each token is assigned a unique value at run-time based on the task you specify.
 
-For example, to start working on an item from our newly created project, we could say.
+<br>
+<br>
+<br>
+
+### entering a project
 
 ```bash
 $ be in nike/shot1/animation
+```
+
+Following this command, `be` will attempt to enter `nike` for the given task, in this case `animation` for `shot1`. As this is our first time entering this task, `be` will ask to create a "development directory". That is, a directory for you to save your files.
+
+```bash
 No development directory found. Create? [Y/n]: y
 ```
 
-Answering yes will cause `be` to "fill in" a template with the information available to it, most prominently the information you provided, in this case `nike`, `shot1` and `animation` which in this exact order means:
+The development directory is then created according to the corresponding template, each token replaced by an actual value relative the task.
+
+This is what the template for `shot1` looks like.
 
 ```yaml
-project: nike
-item: shot1
-type: animation
+# before
+shot: "{cwd}/{project}/shots/{item}/{type}"
+
+# after
+shot: "/projects/nike/shots/shot1/animation"
 ```
 
 `be` also provides values for some additional tokens.
