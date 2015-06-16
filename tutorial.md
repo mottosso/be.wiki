@@ -6,8 +6,6 @@ $ be in nike/shot1/animation
 
 At which point your environment and current working directory have been set-up according to the given context, in this case for **animation** on **shot1** for the project **nike**.
 
-Let's have a look at how to get started.
-
 <br>
 <br>
 <br>
