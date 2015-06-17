@@ -6,3 +6,5 @@ Kudos to you for wanting to know about the internals of your tools!
 
 ### introduction
 
+- script: and python:
+- subshell
