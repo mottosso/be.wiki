@@ -6,7 +6,7 @@
 
 ### introduction
 
-With the advent of asset tracking software such as [ftrack](http://ftrack.com) and [Shotgun](http://shotgunsoftware.com), managing creative projects have never been easier. However since the focus of such packages is often on people management, the solutions provided for directory and environment management are either too immature or tightly coupled to its associated ecosystem, leading to brittle tools and vendor lock-in.
+With the advent of asset tracking software such as [ftrack](http://ftrack.com) and [Shotgun](http://shotgunsoftware.com), managing creative projects have never been easier. But they are huge and often attempt to cover a wide spectrum of production responsibilities. More often than not does this lead to solutions provided for directory and environment management being either too immature or tightly coupled to its associated ecosystem, leading to brittle tools and vendor lock-in.
 
 `be` separates these responsibilities into a minimal and dedicated open-source project for you to build upon in any production, regardless of their surrounding people management system.
 
