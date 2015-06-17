@@ -4,7 +4,7 @@ Usage: be in [OPTIONS] CONTEXT
   Set the current context to `context`
 
   Usage:
-      $ be in project/item/type
+      $ be in project/item/task
 
 Options:
   -y, --yes  Automatically accept any questions

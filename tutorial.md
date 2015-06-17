@@ -104,8 +104,8 @@ The preset comes with a few items already defined. Feel free to adjust these to 
 
 ```bash
 $ cat templates.yaml
-asset: "{cwd}/{project}/assets/{item}/{type}"
-shot: "{cwd}/{project}/shots/{item}/{type}"
+asset: "{cwd}/{project}/assets/{item}/{task}"
+shot: "{cwd}/{project}/shots/{item}/{task}"
 ```
 
 Each item is then matched to a corresponding template. A template is a string of "tokens" - that is, a name surrounded by curly-brackets `{` and `}`. Each token is assigned a unique value at run-time based on the task you specify.
@@ -132,7 +132,7 @@ This is what the template for `shot1` looks like.
 
 ```yaml
 # before
-shot: "{cwd}/{project}/shots/{item}/{type}"
+shot: "{cwd}/{project}/shots/{item}/{task}"
 
 # after
 shot: "/projects/nike/shots/shot1/animation"
@@ -143,7 +143,7 @@ These are the values `be` uses to fill the template in.
 ```yaml
 project: The specified project
 item: The specified item
-type: The specified type
+task: The specified task
 cwd: The directory in which you called `be`
 user: The currently logged on user
 ```

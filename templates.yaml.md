@@ -9,8 +9,8 @@ name: pattern
 **example**
 
 ```yaml
-asset: "{cwd}/{project}/assets/{item}/{type}"
-shot: "{cwd}/{project}/film/{item}/{type}"
+asset: "{cwd}/{project}/assets/{item}/{task}"
+shot: "{cwd}/{project}/film/{item}/{task}"
 ```
 
 **tokens**
@@ -20,7 +20,7 @@ These are the available tokens in a template.
 ```yaml
 project: The specified project
 item: The specified item
-type: The specified type
+task: The specified task
 cwd: The directory in which you called `be`
 user: The currently logged on user
 ```
@@ -31,12 +31,12 @@ Using the `@` character causes the templating engine to go look for an existing 
 
 ```yaml
 PROJECT: "{cwd}/{project}"
-asset: "{@PROJECT}/assets/{item}/{type}"
-shot: "{@PROJECT}/film/{item}/{type}"
+asset: "{@PROJECT}/assets/{item}/{task}"
+shot: "{@PROJECT}/film/{item}/{task}"
 ```
 
 Once read, the resulting pattern for `asset` will look like this.
 
 ```yaml
-asset: "{cwd}/{project}/assets/{item}/{type}"
+asset: "{cwd}/{project}/assets/{item}/{task}"
 ```
