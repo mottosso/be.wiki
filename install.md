@@ -24,3 +24,4 @@ $ pwd
 Now head on the the [[tutorial]], or [be by example](https://gist.github.com/mottosso/840b3edf532df286f2dd) for more.
 
 - [[tutorial]]
+- [be by example](https://gist.github.com/mottosso/840b3edf532df286f2dd)
