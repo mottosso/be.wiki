@@ -7,6 +7,7 @@
 - [[tutorial]]
 - [[presets]]
 - [[integration]]
+- [[internal]]
 - [[reference]]
 
 **commands**
