@@ -50,6 +50,18 @@ asset: "{cwd}/{project}/assets/{item}/{type}"
 shot: "{cwd}/{project}/film/{item}/{type}"
 ```
 
+**tokens**
+
+These are the available tokens in a template.
+
+```yaml
+project: The specified project
+item: The specified item
+type: The specified type
+cwd: The directory in which you called `be`
+user: The currently logged on user
+```
+
 **references**
 
 Using the `@` character causes the templating engine to go look for an existing name within `templates.yaml`.
