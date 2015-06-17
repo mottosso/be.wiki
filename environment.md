@@ -1,9 +1,13 @@
 ### read environment variables
 
-- BE_PRESETSDIR: Optional absolute path to where presets are stored, defaults to your home directory, .be/presets
-- BE_GITHUB_USERNAME: Optional GitHub username, useful when requiring more than 40 presets/hour
-- BE_GITHUB_API_TOKEN: Optional GitHub token
+```yaml
+BE_PRESETSDIR: Optional absolute path to presets storage [1]
+BE_GITHUB_USERNAME: Optional GitHub username [2]
+BE_GITHUB_API_TOKEN: Optional GitHub token
 ```
+
+- [1] Defaults to your home directory, .be/presets
+- [2] GitHub credentials are required for fetching presets more often than 40/hour.
 
 ### written environment 
 
