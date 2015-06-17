@@ -37,9 +37,17 @@ python:
 
 [[templates]] define a directory layout for each item in your [[inventory]].
 
+**syntax**
+
 ```yaml
-# syntax
 name: pattern
+```
+
+**example**
+
+```yaml
+asset: "{cwd}/{project}/assets/{item}/{type}"
+shot: "{cwd}/{project}/film/{item}/{type}"
 ```
 
 **references**
@@ -48,14 +56,14 @@ Using the `@` character causes the templating engine to go look for an existing 
 
 ```yaml
 project: "{cwd}/{project}"
-asset: "{@project}/assets/{asset}/{family}/private/{user}"
-shot: "{@project}/film/{asset}/private/{user}"
+asset: "{@project}/assets/{item}/{type}"
+shot: "{@project}/film/{item}/{type}"
 ```
 
 Once read, the resulting pattern for `asset` will look like this.
 
 ```yaml
-asset: "{cwd}/{project}/assets/{asset}/{family}/private/{user}"
+asset: "{cwd}/{project}/assets/{item}/{type}"
 ```
 
 <br>
