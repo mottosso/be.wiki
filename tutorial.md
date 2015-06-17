@@ -130,13 +130,6 @@ No development directory found. Create? [Y/n]: y
 
 The development directory is then created according to the corresponding template, each token replaced by an actual value relative the task.
 
-To automatically change your working directory to the newly created development directory, pass `--enter`.
-
-```bash
-$ exit
-$ be in evasive_cactus/shot1/animation --enter
-```
-
 This is what the template for `shot1` looks like.
 
 ```yaml
@@ -155,6 +148,13 @@ item: The specified item
 task: The specified task
 cwd: The directory in which you called `be`
 user: The currently logged on user
+```
+
+To automatically change your working directory to the newly created development directory, pass `--enter`.
+
+```bash
+$ exit
+$ be in evasive_cactus/shot1/animation --enter
 ```
 
 <br>
