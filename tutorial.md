@@ -117,10 +117,10 @@ Each item is then matched to a corresponding template. A template is a string of
 ### entering a project
 
 ```bash
-$ be in nike/shot1/animation
+$ be in evasive_cactus/shot1/animation
 ```
 
-Following this command, `be` will attempt to enter `nike` for the given task, in this case `animation` for `shot1`. As this is our first time entering this task, `be` will ask to create a "development directory". That is, a directory for you to save your files.
+Following this command, `be` will attempt to enter `evasive_cactus` for the given task, in this case `animation` for `shot1`. As this is our first time entering this task, `be` will ask to create a "development directory". That is, a directory for you to save your files.
 
 ```bash
 No development directory found. Create? [Y/n]: y
@@ -158,22 +158,13 @@ When entering a project, `be` does two things. One of which is to apply a number
 
 ```bash
 $ be dump
-ACTIVE=true
-DEVELOPMENTDIR=/projects/nike/shots/shot1/animat
-ion
-ITEM=shot1
-PROJECT=nike
-PROJECTROOT=/projects/nike
-PROJECTSROOT=/projects
-TYPE=animation
+BE_ACTIVE=true
+BE_DEVELOPMENTDIR=/projects/evasive_cactus/shots/shot1/animation
+BE_ITEM=shot1
+BE_PROJECT=evasive_cactus
+BE_PROJECTROOT=/projects/evasive_cactus
+BE_PROJECTSROOT=/projects
+BE_TYPE=animation
 ```
 
-```yaml
-BE_PROJECT (str): Name of current project
-BE_ITEM (str): Name of current item
-BE_TYPE (str): Family of current item
-BE_DEVELOPMENTDIR (str): Absolute path to current development directory
-BE_PROJECTROOT (str): Absolute path to current project
-BE_PROJECTSROOT (str): Absolute path to where projects are located
-BE_ACTIVE (bool): In an active environment
-```
+- [[See full list|templates]]
