@@ -15,13 +15,15 @@ redirect:
     BE_SCRIPT: MYSCRIPT
 
 
-# The build system is modeled after Travis-CI and consists
-# of two primary steps; install and script. "install" is
-# where you gather any required dependencies for your
-# project, whereas "script" triggers the actual build.
+# Provide a series of commands to be run
+# upon entering a project.
 script:
-- echo "Building.."
+- echo "Welcome to $BE_PROJECT, $BE_USER"
 
+# Provide a series of Python statements
+# to be run upon entering a project.
+python:
+- print "Hello from Python!"
 ```
 
 <br>
