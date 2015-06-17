@@ -34,7 +34,7 @@ BE_ACTIVE (bool): In an active environment
 <br>
 <br>
 
-### unix
+### note on bash
 
 Since bash treats `\` as an escape character, for cases where your template contains `\` you must enter a project with `\\`.
 
