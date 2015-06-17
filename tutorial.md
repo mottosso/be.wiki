@@ -22,7 +22,9 @@ $ photoshop
 
 ### introduction
 
-Artists don't like to mess about with technicalities and convention. But developers depend on it. `be` helps developers by allowing artists to transparently embed information about the task they are about to perform. Developers can then use this information to build tools that know of the artists intentions; i.e. tools that are sensitive to the current context.
+Artists don't like to mess about with technicalities and convention. But developers depend on it.
+
+`be` helps developers by allowing artists to transparently embed information about the task they are about to perform. Developers can then use this information to build tools that know of the artists intentions; i.e. tools that are sensitive to the current context.
 
 It allows tools to ask questions typically only accessible to the artist him/herself.
 
@@ -30,6 +32,19 @@ It allows tools to ask questions typically only accessible to the artist him/her
 - What is the current project?
 - What is the asset I'm working on?
 - For which task am I working on this asset?
+
+The benefits, in short.
+
+`be` allows developers to:
+
+- define a project directory structure up-front
+- decide what information to make available in an environment per-project
+- develop context-sensitive tools that harnesses this environment
+
+`be` allows artists to:
+
+- get started quickly using pre-formatted directory layouts
+- harness the context-sensitive tools developed for their environment
 
 <br>
 <br>
