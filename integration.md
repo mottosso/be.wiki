@@ -23,3 +23,21 @@ redirect:
 ```
 
 The next time you enter this project, your custom environment variables will be filled in with data from the source variables.
+
+<br>
+<br>
+<br>
+
+### available variables
+
+Here are all the variables you may choose to redirect.
+
+```yaml
+BE_PROJECT (str): Name of current project
+BE_ITEM (str): Name of current item
+BE_TYPE (str): Family of current item
+BE_DEVELOPMENTDIR (str): Absolute path to current development directory
+BE_PROJECTROOT (str): Absolute path to current project
+BE_PROJECTSROOT (str): Absolute path to where projects are located
+BE_ACTIVE (bool): In an active environment
+```
