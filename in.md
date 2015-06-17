@@ -1,11 +1,6 @@
 ```
 Usage: be in [OPTIONS] CONTEXT
 
-Error: Missing argument "context".None
-
-marcus@ALIENFX>be in --help
-Usage: be in [OPTIONS] CONTEXT
-
   Set the current context to `context`
 
   Usage:
