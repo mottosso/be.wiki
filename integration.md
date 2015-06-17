@@ -1,4 +1,4 @@
-`be` applies a number of environment variables to the running process. In an existing system, you may prefer having the information stored in variables you already use.
+`be` is codependent and relies heavily on interacting with other processes in production.
 
 <br>
 <br>
