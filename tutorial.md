@@ -22,7 +22,7 @@ $ photoshop
 
 ### introduction
 
-`be` helps developers by allowing artists to transparently embed information about the task they are about to perform. Developers can then use this information to build tools that know of the artists intentions; i.e. tools that are sensitive to the current context.
+Artists don't like to mess about with technicalities and convention. But developers depend on it. `be` helps developers by allowing artists to transparently embed information about the task they are about to perform. Developers can then use this information to build tools that know of the artists intentions; i.e. tools that are sensitive to the current context.
 
 It allows tools to ask questions typically only accessible to the artist him/herself.
 
