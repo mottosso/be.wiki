@@ -1,4 +1,4 @@
-`be` is available on PyPI.
+To install be.
 
 ```bash
 $ pip install be
