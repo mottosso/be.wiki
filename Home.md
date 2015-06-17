@@ -32,3 +32,7 @@ I'm Marcus. I've worked on a number of major productions in the film, commercial
 
 - [my company](http://abstractfactory.io)
 - [my linkedin](https://uk.linkedin.com/in/marcusottosson)
+
+### goal
+
+To facilitate sharing of project configurations and asset management tools.
