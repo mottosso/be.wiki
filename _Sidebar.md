@@ -6,6 +6,7 @@
 - [[install]]
 - [[tutorial]]
 - [[presets]]
+- [[integration]]
 - [[reference]]
 
 **commands**
