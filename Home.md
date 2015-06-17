@@ -20,7 +20,8 @@ Sometimes you need scheduling, reports, tracking, chat, forums and cloud access.
 
 - the command-line interface was modelled after [Docker](https://www.docker.com/tryit/)
 - the preset database after [Package Control](https://packagecontrol.io/) for Sublime Text
-- the templating system after an open source project called [Lucidity](https://github.com/4degrees/lucidity)
+- the templating engine after an open source project called [Lucidity](https://github.com/4degrees/lucidity)
+- the build system was inspired by [Travis CI](http://docs.travis-ci.com)
 
 ### who are you?
 
