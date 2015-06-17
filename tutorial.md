@@ -1,4 +1,4 @@
-`be` takes the naive approach to content creation and flips it upside down. Rather than first creating and *then* deciding on how and where to store it, the decision is made up-front.
+`be` takes the naive approach to content creation and flips it upside down. Rather than first creating and *then* deciding on how and where to store things, the decision is made up-front.
 
 A typical use of `be` might looks something like this.
 
