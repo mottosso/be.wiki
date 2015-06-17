@@ -1,4 +1,4 @@
-`be` is codependent and relies heavily on interacting with other processes in production.
+In this document you'll find information on how to integrate `be` in your current production.
 
 <br>
 <br>
@@ -6,7 +6,19 @@
 
 ### introduction
 
-`be` thrives on collaboration. Not just amongst artists and developers, but between the often disparate tools part of any production pipeline. That's why you can "redirect" any of the environment variables it applies to better suit your workflow.
+`be` thrives on collaboration. Not just amongst artists and developers, but between the often disparate tools part of any production pipeline. `be` provides several mechanisms for it to interact with your surrounding system.
+
+- script
+- alias
+- redirect
+
+<br>
+<br>
+<br>
+
+### script
+
+Scripts allow developers to trigger arbitrary commands, both shell and Python upon an artist entering a project.
 
 <br>
 <br>
@@ -14,11 +26,12 @@
 
 ### alias
 
-lorem
+Aliases enables developers with the ability to provide their artists with shortcuts to executables relevant to the current project.
 
 <br>
 <br>
 <br>
+
 ### redirecting
 
 In your [[`be.yaml`|reference#be.yaml]], enter any of `be`'s environment variables, followed by where you would like them to go.
