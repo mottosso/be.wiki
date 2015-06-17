@@ -75,7 +75,7 @@ From the perspective of `be`, the developer and the artist launching Maya, it do
 
 `be` applies a number of environment variables to a command-line session upon an artist entering a project. You can override their default names via the `redirect` portion of the configuration file.
 
-In your [[be.yaml|reference#be.yaml]], enter any of `be`'s environment variables, followed by where you would like them to go.
+In your [[be.yaml|be.yaml]], enter any of `be`'s environment variables, followed by where you would like them to go.
 
 ```yaml
 redirect:
