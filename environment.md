@@ -9,7 +9,7 @@ BE_GITHUB_API_TOKEN: Optional GitHub token
 ```
 
 - [1] Defaults to your home directory, .be/presets
-- [2] GitHub credentials are required for fetching presets more often than 40/hour.
+- [2] See [[extended-preset-access|advanced#extended-preset-access]] for details
 
 ### written environment 
 
