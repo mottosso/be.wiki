@@ -63,6 +63,39 @@ asset: "{cwd}/{project}/assets/{asset}/{family}/private/{user}"
 <br>
 <br>
 
+### inventory.yaml
+
+The items of a project.
+
+**syntax**
+
+```yaml
+template:
+- item
+```
+
+**example**
+
+```yaml
+asset:
+- ben
+- jerry
+- bob:
+    description: "Handsome fellow"
+
+shot:
+- 1000
+- 2000
+
+abc:
+- custom
+- template
+```
+
+<br>
+<br>
+<br>
+
 ### environment variables
 
 ```yaml
