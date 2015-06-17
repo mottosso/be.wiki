@@ -1,5 +1,7 @@
 ### read environment variables
 
+These are the environment variables `be` reads upon starting up, all of which are optional.
+
 ```yaml
 BE_PRESETSDIR: Optional absolute path to presets storage [1]
 BE_GITHUB_USERNAME: Optional GitHub username [2]
@@ -10,6 +12,8 @@ BE_GITHUB_API_TOKEN: Optional GitHub token
 - [2] GitHub credentials are required for fetching presets more often than 40/hour.
 
 ### written environment 
+
+These are the environment variables `be` writes upon entering a project.
 
 ```yaml
 BE_PROJECT (str): Name of current project
