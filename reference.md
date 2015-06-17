@@ -1,6 +1,6 @@
 ### be.yaml
 
-```
+```yaml
 # be config
 
 # be stores information in environment variables.
