@@ -35,4 +35,4 @@ I'm Marcus. I've worked on a number of major productions in the film, commercial
 
 ### goal
 
-To facilitate sharing of project configurations and asset management tools.
+To facilitate the sharing of project configurations and asset management tools.
