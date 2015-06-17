@@ -21,6 +21,10 @@
 - [[templates.yaml]]
 - [[environment.yaml]]
 
+**aliases**
+
+- [[home]]
+
 **commands**
 
 - [[be]]
