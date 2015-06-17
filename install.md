@@ -1,6 +1,4 @@
-`be` requires Python 2.6-2.7.
-
-Here's how you can install.
+`be` requires Python 2.6-2.7 and pip. Here's how you can install.
 
 ![untitled](https://cloud.githubusercontent.com/assets/2152766/8212272/a7e5765c-1512-11e5-97dd-8ae0603b396d.gif)
 
