@@ -31,7 +31,7 @@ Aliases enables developers with the ability to provide their artists with shortc
 - outside-in
 - inside-out
 
-##### - outside-in
+#### outside-in
 
 This means to bring your system specifics into the `be.yaml` configuration file.
 
@@ -42,7 +42,7 @@ alias:
 
 This approach works well for well insulated and single-platform environments in which you have full control over where software gets installed.
 
-##### - inside-out
+#### inside-out
 
 A cross-platform and more resilient alternative is to provide aliases to scripts that are then responsible for launching the appropriate version for the current platform.
 
