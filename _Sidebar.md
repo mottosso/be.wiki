@@ -1,4 +1,4 @@
-`be`, a minimal asset management system powered by the command-line.
+`be`, a minimal directory and environment management system for creative projects.
 
 **table of contents**
 
