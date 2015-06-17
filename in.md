@@ -8,5 +8,6 @@ Usage: be in [OPTIONS] CONTEXT
 
 Options:
   -y, --yes  Automatically accept any questions
+  -a, --as TEXT  Enter project as a different user
   --help     Show this message and exit.
 ```
