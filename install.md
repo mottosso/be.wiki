@@ -1,6 +1,4 @@
-```bash
-$ pip install be
-```
+![untitled](https://cloud.githubusercontent.com/assets/2152766/8212135/e6ad0996-1511-11e5-8bbf-19e2fd633902.gif)
 
 <br>
 <br>
