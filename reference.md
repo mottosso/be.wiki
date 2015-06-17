@@ -19,26 +19,9 @@ redirect:
 # of two primary steps; install and script. "install" is
 # where you gather any required dependencies for your
 # project, whereas "script" triggers the actual build.
-before_install: # Not implemented
-- echo "About to install.."
-
-install: # Not implemented
-- echo "Installing.."
-
-before_script: # Not implemented
-- echo "About to build.."
-
 script:
 - echo "Building.."
 
-after_success: # Not implemented
-- echo "Build succeeded!"
-
-after_failure: # Not implemented
-- echo "Build failed.."
-
-after_script: # Not implemented
-- echo "Build finished"
 ```
 
 <br>
