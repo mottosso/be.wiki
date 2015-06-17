@@ -9,10 +9,13 @@
 - [[integration]]
 - [[internal]]
 - [[reference]]
-  - [[be.yaml]]
-  - [[inventory.yaml]]
-  - [[templates.yaml]]
-  - [[environment.yaml]]
+
+**reference**
+
+- [[be.yaml]]
+- [[inventory.yaml]]
+- [[templates.yaml]]
+- [[environment.yaml]]
 
 **commands**
 
