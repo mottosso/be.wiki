@@ -13,7 +13,7 @@ At which point you are `in` the project `spiderman`, ready to work on `animation
 A follow up to this command typically involves launching the software you intend on using for this task.
 
 ```bash
-$ maya
+$ photoshop
 ```
 
 <br>
