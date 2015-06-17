@@ -1,4 +1,4 @@
-`be` is an alternative to the directory and environment management portion of commercially available cloud-based asset management tools.
+`be` is an alternative to the directory and environment management portion of some commercially available cloud-based asset management tools.
 
 <br>
 <br>
