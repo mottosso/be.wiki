@@ -14,7 +14,7 @@
 
 ### how to redirect
 
-In your `be.yaml`, enter any of `be`'s environment variables, followed by where you would like them to go.
+In your [[`be.yaml`|reference#be.yaml]], enter any of `be`'s environment variables, followed by where you would like them to go.
 
 ```yaml
 redirect:
