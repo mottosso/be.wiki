@@ -6,7 +6,7 @@ $ pip install be
 <br>
 <br>
 
-### quick test
+### quickstart
 
 Type this in to make sure everything is working well.
 
