@@ -6,16 +6,7 @@
 
 Sometimes you need scheduling, reports, tracking, chat, forums and cloud access. And sometimes all you need are the basics. `be` is open-source, cross-platform and powered by the command-line.
 
-`be` allows developers to:
-
-- define a project directory structure up-front
-- decide what information to make available in an environment per-project
-- develop context-sensitive tools that harnesses this environment
-
-`be` allows artists to:
-
-- get started quickly using pre-formatted directory layouts
-- harness the context-sensitive tools developed for their environment
+- [[read more|tutorial]]
 
 ### why `be`?
 
