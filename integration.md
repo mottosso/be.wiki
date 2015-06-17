@@ -32,7 +32,9 @@ Aliases enables developers with the ability to provide their artists with shortc
 <br>
 <br>
 
-### redirecting
+### redirect
+
+`be` applies a number of environment variables to a command-line session upon an artist entering a project. You can override their default names via the `redirect` portion of the configuration file.
 
 In your [[`be.yaml`|reference#be.yaml]], enter any of `be`'s environment variables, followed by where you would like them to go.
 
