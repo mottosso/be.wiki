@@ -16,11 +16,18 @@ BE_GITHUB_API_TOKEN: Optional GitHub token
 These are the environment variables `be` writes upon entering a project.
 
 ```yaml
-BE_PROJECT (str): Name of current project
-BE_ITEM (str): Name of current item
-BE_TYPE (str): Family of current item
-BE_DEVELOPMENTDIR (str): Absolute path to current development directory
-BE_PROJECTROOT (str): Absolute path to current project
-BE_PROJECTSROOT (str): Absolute path to where projects are located
-BE_ACTIVE (bool): In an active environment
+BE_PROJECT: Name of current project
+BE_ITEM: Name of current item
+BE_TYPE: Family of current item
+BE_DEVELOPMENTDIR: Absolute path to current development directory
+BE_PROJECTROOT: Absolute path to current project
+BE_PROJECTSROOT: Absolute path to where projects are located
+BE_ACTIVE: In an active environment
+BE_USER: Active[1] user
+BE_SCRIPT: Path to script executed when entering a project
+BE_PYTHON: Python command executed when entering a project
+BE_ENTER: Whether or not the development directory was entered
+BE_TEMPDIR: Path to current `be` temporary directory.
 ```
+
+- [1] can be overridden by using [[--as|in#--as]]
