@@ -5,7 +5,7 @@
 - [[home]]
 - [[install]]
 - [[tutorial]]
-- [[preset]]
+- [[presets]]
 - [[reference]]
 
 **commands**
