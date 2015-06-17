@@ -35,7 +35,7 @@ python:
 
 ### templates.yaml
 
-[[templates]] define a directory layout for each item in your [[inventory]].
+Templates define a directory layout for each item in your inventory.
 
 **syntax**
 
