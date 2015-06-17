@@ -29,3 +29,15 @@ BE_PROJECTROOT (str): Absolute path to current project
 BE_PROJECTSROOT (str): Absolute path to where projects are located
 BE_ACTIVE (bool): In an active environment
 ```
+
+<br>
+<br>
+<br>
+
+### unix
+
+Since bash treats `\` as an escape character, for cases where your template contains `\` you must enter a project with `\\`.
+
+```bash
+$ be in spiderman/seq01\\shot001/animation --enter
+```
