@@ -1,4 +1,6 @@
-`be` takes the naive approach to content creation and flips it upside down. Rather than first creating and *then* deciding on how and where to store things, the decision is made up-front.
+`be` helps developers help their artists.
+
+It takes a naive approach to content creation and flips it upside down. Rather than first creating and *then* deciding on how and where to store things, the decision is made up-front.
 
 A typical use of `be` might looks something like this.
 
@@ -6,7 +8,7 @@ A typical use of `be` might looks something like this.
 $ be in spiderman/shot1/animation
 ```
 
-At which point you are in the project `spiderman`, ready to work on `animation` for `shot1`.
+At which point you are `in` the project `spiderman`, ready to work on `animation` for `shot1`.
 
 A follow up to this command typically involves launching the software you intend on using for this task.
 
@@ -18,16 +20,35 @@ $ maya
 <br>
 <br>
 
+### introduction
+
+`be` helps developers by allowing artists to transparently embed information about the task they are about to perform. Developers can then use this information to build tools that know of the artists intentions; i.e. tools that are sensitive to the current context.
+
+It allows tools to ask questions typically only accessible to the artist him/herself.
+
+- Where do I save my files?
+- What is the current project?
+- What is the asset I'm working on?
+- For which task am I working on this asset?
+
+<br>
+<br>
+<br>
+
 ### getting started
+
+From an artist's perspective, getting started on new projects is also made easier.
 
 ```bash
 $ be new tutorial-project
 "evasive_cactus" created
 ```
 
-`new` is a subcommand of `be` whos responsibility is to creates a project from a given *preset*. Presets offer an intuitive way of encapsulating a project configuration and share it with others. Since this is our first time using the preset `ad`, `be` will go ahead and download it for us from it's [available presets online](https://github.com/mottosso/be-presets).
+Following this command, `be` goes out looking on the internet for project presets matching the term "tutorial-project" and creates a project using it.
 
-Once complete, it will have created a new directory `evasive_cactus` within your current working directory and copied over the preset for you to customise.
+Presets are tiny collections of `be` configuration files that artists and developers build together and then reuse across similar projects. They can also be shared with the world via the [`be` hub](https://github.com/mottosso/be-presets), a central repository of available presets, which is also where [`tutorial-project`](https://github.com/mottosso/be-tutorial-project) comes from.
+
+Once complete, it will have created a new directory `evasive_cactus` within your current working directory and applied the preset for you to customise.
 
 ```bash
 ▾ evasive_cactus/
