@@ -43,8 +43,9 @@ The benefits, in short.
 
 `be` allows artists to:
 
+- not worry about where to save files
 - get started quickly using pre-formatted directory layouts
-- harness the context-sensitive tools developed for their environment
+- use the context-sensitive tools developed for their environment
 
 <br>
 <br>
