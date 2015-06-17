@@ -23,7 +23,7 @@
 
 **aliases**
 
-- [[alias-home|home]]
+- [[home|alias-home]]
 
 **commands**
 
