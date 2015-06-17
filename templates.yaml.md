@@ -1,5 +1,3 @@
-### templates.yaml
-
 Templates define a directory layout for each item in your inventory.
 
 **syntax**
