@@ -10,7 +10,7 @@ $ pip install be
 
 Type this in to make sure everything is working well.
 
-```bash
+```
 $ be new ad
 Finding preset for "ad"..
 Pulling mottosso/be-ad..
