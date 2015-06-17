@@ -55,9 +55,9 @@ shot: "{cwd}/{project}/film/{item}/{type}"
 Using the `@` character causes the templating engine to go look for an existing name within `templates.yaml`.
 
 ```yaml
-project: "{cwd}/{project}"
-asset: "{@project}/assets/{item}/{type}"
-shot: "{@project}/film/{item}/{type}"
+PROJECT: "{cwd}/{project}"
+asset: "{@PROJECT}/assets/{item}/{type}"
+shot: "{@PROJECT}/film/{item}/{type}"
 ```
 
 Once read, the resulting pattern for `asset` will look like this.
