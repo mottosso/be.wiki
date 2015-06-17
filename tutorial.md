@@ -1,10 +1,14 @@
-`be` builds upon the simple philosophy that rather than first creating content and *then* deciding how and where to store it, the decision is made up-front. Therefore, a typical use of `be` might looks something like this.
+`be` takes the naive approach to content creation and flips it upside down. Rather than first creating and *then* deciding how and where to store it, the decision is made up-front.
+
+A typical use of `be` might looks something like this.
 
 ```bash
 $ be in spiderman/shot1/animation
 ```
 
-At which point your environment and current working directory have been "set-up" according to the given "task" - in this case for **animation** on **shot1** for the project **nike**, ready for a follow-up command to launch your digital content creation application.
+At which point you are in the project `spiderman`, ready to work on `animation` for `shot1`.
+
+A follow up to this command typically involves launching the software you intend on using for this task.
 
 ```bash
 $ maya
