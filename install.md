@@ -21,6 +21,6 @@ $ pwd
 /projects/organic_power/shots/shot1/animation
 ```
 
-Now head on the the [[tutorial]] for more.
+Now head on the the [[tutorial]], or [be by example](https://gist.github.com/mottosso/840b3edf532df286f2dd) for more.
 
 - [[tutorial]]
