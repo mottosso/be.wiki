@@ -12,6 +12,12 @@ redirect:
     BE_DEVELOPMENTDIR: MYDEVELOPMENTDIR
     BE_SCRIPT: MYSCRIPT
 
+# custom aliases on a per-project basis
+alias:
+    app: "notepad"
+    maya: "/opt/var/autodesk/maya2015/bin/maya.exe"
+    photoshop: "c:\program files\adobe\photoshop\photoshop.exe"
+
 # Provide a series of commands to be run
 # upon entering a project.
 script:
