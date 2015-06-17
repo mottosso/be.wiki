@@ -89,7 +89,7 @@ These two files are the absolute minimum for any project. The inventory represen
 Let's have a look inside `inventory.yaml`.
 
 ```bash
-$ cd nike
+$ cd evasive_cactus
 $ cat inventory.yaml
 asset:
 - myasset
@@ -135,7 +135,7 @@ This is what the template for `shot1` looks like.
 shot: "{cwd}/{project}/shots/{item}/{task}"
 
 # after
-shot: "/projects/nike/shots/shot1/animation"
+shot: "/projects/evasive_cactus/shots/shot1/animation"
 ```
 
 These are the values `be` uses to fill the template in.
