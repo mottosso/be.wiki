@@ -25,5 +25,5 @@
 
 **faq**
 
-- [[ftrack|cloud]]
-- [[shotgun|cloud]]
+- [[ftrack|others]]
+- [[shotgun|others]]
