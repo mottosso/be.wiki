@@ -22,6 +22,8 @@ script:
 
 # Provide a series of Python statements
 # to be run upon entering a project.
+# Note: these commands are run *before* script
+# and *before* entering the sub-shell.
 python:
 - print "Hello from Python!"
 ```
