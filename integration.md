@@ -26,7 +26,46 @@ Scripts allow developers to trigger arbitrary commands, both shell and Python up
 
 ### alias
 
-Aliases enables developers with the ability to provide their artists with shortcuts to executables relevant to the current project.
+Aliases enables developers with the ability to provide their artists with shortcuts to executables relevant to the current project. There are two ways in which you can work with aliases.
+
+- outside-in
+- inside-out
+
+#### outside-in
+
+This means to bring your system specifics into the `be.yaml` configuration file.
+
+```yaml
+alias:
+    maya: "c:/program files/autodesk/maya2016/bin/maya.exe"
+```
+
+This approach works well for well insulated and single-platform environments in which you have full control over where software gets installed.
+
+#### inside-out
+
+A cross-platform and more resilient alternative is to provide aliases to scripts that are then responsible for launching the appropriate version for the current platform.
+
+```yaml
+alias:
+    maya: maya2016
+```
+
+In this case, your system is assumed to have access to a file called `maya2016` somewhere on the current `PATH`. This file, let's call it script, is then responsible for looking up your platform, your environment and user to determine which exact software to launch and where to find it.
+
+On a Linux workstation, the following may be the contents of `maya2016` available on the `PATH`.
+
+```bash
+/programs/maya2016/bin/maya
+```
+
+Similarly, within the same production but on a separate workstation, this time on Windows, another script may be available on the `PATH` looking like this.
+
+```bat
+start "" "c:\program files\autodesk\maya2016\bin\maya.exe"
+```
+
+From the perspective of `be`, the developer and the artist launching Maya, it doesn't matter which is the current platform.
 
 <br>
 <br>
