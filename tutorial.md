@@ -86,7 +86,7 @@ $ be new tutorial-project --name myproject
 
 ### project configuration
 
-These two files are the absolute minimum for any project. The inventory represents all items - also known as "assets" - that are part of a project whereas the template specifies their directory layout on disk.
+These two files are the absolute minimum for any project. The inventory represents all items part of a project, typically assets and shots, whereas the template specifies their directory layout on disk.
 
 Let's have a look inside `inventory.yaml`.
 
