@@ -26,7 +26,7 @@ Scripts allow developers to trigger arbitrary commands, both shell and Python up
 
 ### alias
 
-Aliases enables developers with the ability to provide their artists with shortcuts to executables relevant to the current project. There are two ways in which you can work with aliases.
+Aliases enables developers to provide artists with shortcuts to executables relevant to the current project. There are two ways in which you can work with aliases.
 
 - outside in
 - inside out
