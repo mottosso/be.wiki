@@ -10,12 +10,13 @@
 
 **commands**
 
+
 - [[be]]
+  - [[?]]
   - [[in]]
   - [[new]]
   - [[ls]]
   - [[dump]]
-  - [[what]]
   - [[update]]
   - [[preset]]
     - [[ls|preset-ls]]
