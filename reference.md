@@ -1,5 +1,7 @@
 ### be.yaml
 
+The per-project configuration of `be`.
+
 ```yaml
 # be config
 
