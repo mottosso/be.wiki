@@ -2,7 +2,9 @@
 
 ### what is `be`?
 
-Sometimes you need scheduling, chat, reports, tracking, kanban and cloud access. And sometimes all you need are the basics. `be` is an open-source, cross-platform and minimal asset management system for creative projects and is powered by the command-line.
+`be` is asset management for creative projects.
+
+Sometimes you need scheduling, chat, reports, tracking, kanban and cloud access. And sometimes all you need are the basics. `be` is an open-source, cross-platform and minimal asset management system powered by the command-line.
 
 ### why `be`?
 
