@@ -80,8 +80,7 @@ template:
 asset:
 - ben
 - jerry
-- bob:
-    description: "Handsome fellow"
+- bob
 
 shot:
 - 1000
