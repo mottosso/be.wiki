@@ -1,7 +1,7 @@
 ```
 Usage: be [OPTIONS] COMMAND [ARGS]...
 
-  be - Minimal Asset Management System
+  be - Minimal Directory and Environment Management System
 
   be initialises a context-sensitive environment for your project. Use "new"
   to start a new project, followed by "in" to enter it. A directory structure
@@ -46,5 +46,4 @@ Commands:
   new     Create new default preset Usage: $ be new...
   preset  Create, manipulate and query presets
   update  Update a local preset This command will cause...
-  what    Print current context
 ```
