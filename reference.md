@@ -16,7 +16,6 @@ redirect:
     BE_DEVELOPMENTDIR: MYDEVELOPMENTDIR
     BE_SCRIPT: MYSCRIPT
 
-
 # Provide a series of commands to be run
 # upon entering a project.
 script:
