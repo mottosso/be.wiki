@@ -8,7 +8,7 @@ A typical use of `be` might looks something like this.
 $ be in myproject/myasset/mytask
 ```
 
-At which point you are `in` the project `spiderman`, ready to work on `animation` for `shot1`.
+At which point you are `in` the project `myproject`, ready to work on `mytask` for `myasset`.
 
 A follow up to this command typically involves launching the software you intend on using for this task.
 
