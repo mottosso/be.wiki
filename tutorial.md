@@ -26,6 +26,8 @@ Artists don't like to mess about with technicalities and convention. But develop
 
 `be` is the middleground. It helps developers by having artists transparently embed information about the task they are about to perform. Developers can then use this information to build tools that know of the artists intentions; i.e. tools that are sensitive to the current context.
 
+For example, have a look at this [simple asset browser](). (todo)
+
 It allows tools to ask questions typically only accessible to the artist him/herself.
 
 - Where do I save my files?
