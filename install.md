@@ -1,5 +1,3 @@
-To install be.
-
 ```bash
 $ pip install be
 ```
