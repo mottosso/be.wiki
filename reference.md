@@ -3,8 +3,6 @@
 The per-project configuration of `be`.
 
 ```yaml
-# be config
-
 # be stores information in environment variables.
 # Here you can remap to where this information goes.
 redirect:
