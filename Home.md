@@ -4,7 +4,7 @@
 
 `be` is a directory and environment management system for creative projects.
 
-Sometimes you need scheduling, reports, tracking, chat, forums and cloud access. And sometimes all you need are the basics. `be` is open-source, cross-platform and powered by the command-line.
+Sometimes you need scheduling, reports, tracking, chat, forums and cloud access. And sometimes all you need are the basics. `be` is an open-source and cross-platform directory and environment management system powered by the command-line.
 
 - [[read more|tutorial]]
 
