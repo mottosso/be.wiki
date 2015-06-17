@@ -12,6 +12,10 @@
 
 **reference**
 
+- [[environment]]
+
+**configuration**
+
 - [[be.yaml]]
 - [[inventory.yaml]]
 - [[templates.yaml]]
