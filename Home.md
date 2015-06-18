@@ -6,15 +6,23 @@
 
 Sometimes you need scheduling, reports, tracking, chat, forums and cloud access. And sometimes all you need are the basics. `be` is an open-source and cross-platform directory and environment management system powered by the command-line.
 
-- [[read more|tutorial]]
+- [[quickstart]]
 
 ### who is `be` for?
 
-`be` is designed for teams working on lengthy creative projects, from months to years, with a heavy dose of technology, like games and visual effects endeavours.
+`be` is designed for teams working on lengthy creative projects, from months to years, with a heavy dose of technology, like games and visual effects endeavours, and for those who believe pipeline should be open source.
+
+- [[demographic]]
 
 ### why `be`?
 
 `be` was born out of frustration from coordinating the often disjointed project configuration settings common in high-end commercial, games and feature film production. I wanted something simple, something nimble enough to share and discuss with others, yet powerful enough to fit any task.
+
+### what do I do with `be`?
+
+You build. You've effectively tricked your artists into providing valuable information in the form of environment variables. Your tools can benefit from that, and artists will think you're a magician.
+
+In return, anything you build with `be` is compatible with any production also using `be` and vice versa, anything built by anyone else is applicable to you.
 
 ### what does "be" mean?
 
