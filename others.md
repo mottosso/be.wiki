@@ -16,7 +16,7 @@ With the advent of asset tracking software such as [ftrack](http://ftrack.com) a
 
 ### a metaphor
 
-One way of looking at things is to think of your tools as covering as much as possible of your needs. Sometimes, one tool simply isn't enough to stretch across this entire spectrum and causes slack.
+One way of looking at things is to think of your tools as covering as much as possible of your needs. Sometimes, one tool simply isn't enough to stretch across this entire spectrum and causes slack. By introducing a second tool, you end up covering a larger portion of responsibility in a more effective manner.
 
 ![untitled](https://cloud.githubusercontent.com/assets/2152766/8230539/1846bcd4-15b9-11e5-9b04-53bfca099911.gif)
 
