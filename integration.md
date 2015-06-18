@@ -18,7 +18,7 @@ In this document you'll find information on how to integrate `be` in your curren
 
 ### script
 
-Scripts allow developers to trigger arbitrary commands, both shell and Python upon an artist entering a project.
+Scripts allow developers to trigger arbitrary commands upon an artist entering a project.
 
 ```bash
 $ be in hulk/shot01/animation
