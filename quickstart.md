@@ -8,6 +8,11 @@ Here's a series of `be` sessions illustrating basic usage.
 
 ![](https://cloud.githubusercontent.com/assets/2152766/8229125/ff6498c4-15ab-11e5-93cc-093c453ca3c2.gif)
 
+```bash
+$ be new ad
+$ be in reminescent_rings/shot1/animation
+```
+
 <br>
 <br>
 <br>
@@ -16,6 +21,13 @@ Here's a series of `be` sessions illustrating basic usage.
 
 ![untitled](https://cloud.githubusercontent.com/assets/2152766/8230511/c32dccba-15b8-11e5-8c57-34df881a196f.gif)
 
+```bash
+$ be in evasive cactus/shot1/modeling
+$ be dump
+$ echo $BE_ITEM
+$ echo $BE_PROJECT
+$ echo $BE_PROJECTROOT
+```
 <br>
 <br>
 <br>
