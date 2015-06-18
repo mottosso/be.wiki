@@ -5,6 +5,7 @@
 - [[home]]
 - [[install]]
 - [[tutorial]]
+- [[templates]]
 - [[presets]]
 - [[integration]]
 - [[internal]]
