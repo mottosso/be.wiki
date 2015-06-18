@@ -4,7 +4,9 @@
 
 - [[home]]
 - [[install]]
+- [[quickstart]]
 - [[tutorial]]
+- [[demos]]
 - [[templates]]
 - [[presets]]
 - [[integration]]
