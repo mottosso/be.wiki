@@ -18,7 +18,7 @@ These are the environment variables `be` writes upon entering a project.
 ```yaml
 BE_PROJECT: Name of current project
 BE_ITEM: Name of current item
-BE_TYPE: Family of current item
+BE_TASK: Task of current item
 BE_DEVELOPMENTDIR: Absolute path to current development directory
 BE_PROJECTROOT: Absolute path to current project
 BE_PROJECTSROOT: Absolute path to where projects are located
