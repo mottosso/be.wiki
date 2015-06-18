@@ -10,7 +10,7 @@ Sometimes you need scheduling, reports, tracking, chat, forums and cloud access.
 
 ### who is `be` for?
 
-`be` is designed for teams working on lengthy creative projects, from months to years, with a large amount of technology, such as games and visual effects.
+`be` is designed for teams working on lengthy creative projects, from months to years, with a heavy dose of technology, like games and visual effects endeavours.
 
 ### more?
 
