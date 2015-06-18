@@ -23,7 +23,6 @@ Scripts allow developers to trigger arbitrary commands, both shell and Python up
 ```bash
 $ be in hulk/shot01/animation
 Welcome to shot01, marcus
-$ 
 ```
 
 <br>
