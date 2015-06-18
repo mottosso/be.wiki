@@ -28,6 +28,7 @@ BE_SCRIPT: Path to script executed when entering a project
 BE_PYTHON: Python command executed when entering a project
 BE_ENTER: Whether or not the development directory was entered
 BE_TEMPDIR: Path to current `be` temporary directory.
+BE_ALIASDIR: Path to where `be` stores its aliases.
 ```
 
 - [1] can be overridden by using [[--as|in#--as]]
