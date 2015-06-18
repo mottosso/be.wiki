@@ -6,7 +6,7 @@ In this document you'll find information on how to integrate `be` in your curren
 
 ### introduction
 
-`be` thrives on collaboration. Not just amongst artists and developers, but between the often disparate tools part of any production pipeline. `be` provides several mechanisms for it to interact with your surrounding system.
+`be` thrives on collaboration. Not just amongst artists and developers, but between the often disparate tools part of any production pipeline. `be` provides three distinct mechanisms for it to interact with your surrounding system.
 
 - script
 - alias
