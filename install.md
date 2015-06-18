@@ -12,7 +12,7 @@ Let's give it a quick go before moving on the documentation.
 
 ![untitled](https://cloud.githubusercontent.com/assets/2152766/8212811/cc0d8e9a-1515-11e5-8c82-f6c073c783f8.gif)
 
-Now head on the the [[tutorial]] or [be by example](https://gist.github.com/mottosso/840b3edf532df286f2dd) for more.
+Now head on to the [[tutorial]] or [be by example](https://gist.github.com/mottosso/840b3edf532df286f2dd) for more.
 
 - [[tutorial]]
-- [be by example](https://gist.github.com/mottosso/840b3edf532df286f2dd)
+- [be by example](https://gist.github.com/mottosso/840b3edf532df286f2dd
