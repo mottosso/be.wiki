@@ -45,3 +45,7 @@
 
 - [[ftrack|others]]
 - [[shotgun|others]]
+
+**in the wild**
+
+- [hackernews](https://news.ycombinator.com/item?id=9738567)
