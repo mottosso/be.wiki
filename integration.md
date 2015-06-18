@@ -98,6 +98,10 @@ redirect:
 
 The next time you enter this project, your custom environment variables will be filled in with data from the source variables.
 
+- See [full list][1] of available variables.
+
+[1]: https://github.com/mottosso/be/wiki/environment#written-environment
+
 <br>
 <br>
 <br>
