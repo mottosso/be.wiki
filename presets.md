@@ -13,3 +13,19 @@ Sharing your project definitions not only makes the world a better place, it als
 A configuration can be bundled up into a "preset" and the shared. See the presets documentation for how to get started creating and sharing your presets.
 
 - [Presets Documentation](https://github.com/mottosso/be-presets/wiki)
+
+<br>
+<br>
+<br>
+
+### mechanism
+
+When you type `be new` followed by a preset name, `be` will:
+
+1. Look for a matching preset in its local repository, usually `~/.be/presets`
+2. If a match is found, use it, else look remotely, usually in be-presets
+3. If a match is found, download and use, else abort.
+
+The default local repository directory can be overridden by setting the `BE_PRESETDIR` environment variable before calling the command.
+
+- See [[environment]] for more details about available variables.
