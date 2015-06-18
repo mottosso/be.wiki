@@ -13,6 +13,7 @@ Sometimes you need scheduling, reports, tracking, chat, forums and cloud access.
 `be` is designed for teams working on lengthy creative projects, from months to years, with a heavy dose of technology, like games and visual effects endeavours, and for those who believe pipeline should be open source.
 
 - [[demographic]]
+- [[alternatives|others]]
 
 ### why `be`?
 
@@ -32,6 +33,7 @@ In return, anything you build with `be` is compatible with any production also u
 
 `be` was inspired by some of the tools I use.
 
+- the concept was inspired by [shotgun](http://shotgunsoftware.com)
 - the [[command-line interface|be]] was modelled after [Docker](https://www.docker.com/tryit/)
 - the [[preset database|presets]] after [Package Control](https://packagecontrol.io/) for Sublime Text
 - the [[templating engine|templates.yaml]] after an open source project called [Lucidity](https://github.com/4degrees/lucidity)
