@@ -8,15 +8,27 @@ Sometimes you need scheduling, reports, tracking, chat, forums and cloud access.
 
 - [[read more|tutorial]]
 
-### who is `be` for?
+### why `be`?
 
-`be` is designed for teams working on lengthy creative projects, from months to years, with a heavy dose of technology, like games and visual effects endeavours.
+`be` was born out of frustration from coordinating the often disjointed project configuration settings common in high-end commercial, games and feature film production. I wanted something simple, something nimble enough to share and discuss with others, yet powerful enough to fit any task.
 
-### more?
+### what does "be" mean?
 
-You can find all there is to know about `be` right in this wiki, the central repository of project documentation. Here are some more links.
+`be` was named after it's purpose; a task-sensitive command-line session you tell to "**be**come" an environment fit for a particular task simply by saying `be in myproject`. It's pronounced "bee". That's right, just as you would expect.
 
-- [why `be`?](why)
-- [what does "be" mean?](meaning)
-- [what inspired `be`?](inspiration)
-- [who are you?](author)
+### what inspired `be`?
+
+`be` was inspired by some of the tools I use.
+
+- the [[command-line interface|be]] was modelled after [Docker](https://www.docker.com/tryit/)
+- the [[preset database|presets]] after [Package Control](https://packagecontrol.io/) for Sublime Text
+- the [[templating engine|templates.yaml]] after an open source project called [Lucidity](https://github.com/4degrees/lucidity)
+- the [[build system|be.yaml]] was inspired by [Travis CI](http://docs.travis-ci.com)
+- the [[aliases feature|integration#alias]] by [virtualenv](https://virtualenv.pypa.io/en/latest/)
+
+### who are you?
+
+I'm Marcus. I've worked on a number of major productions in the film, commercial and games industry for years. I also help build [pyblish](http://pyblish.com) which complements `be`.
+
+- [my company](http://abstractfactory.io)
+- [my linkedin](https://uk.linkedin.com/in/marcusottosson)
