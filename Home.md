@@ -22,7 +22,7 @@ Sometimes you need scheduling, reports, tracking, chat, forums and cloud access.
 
 You build. You've effectively tricked your artists into providing valuable information in the form of environment variables. Your tools can benefit from that, and artists will think you're a magician.
 
-In return, anything you build with `be` is compatible with any production also using `be` and vice versa, anything built by anyone else is applicable to you.
+In return, anything you build with `be` is compatible with any production also using `be` and vice versa, anything built with `be` by anyone else is applicable to you.
 
 ### what does "be" mean?
 
