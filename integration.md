@@ -20,13 +20,27 @@ In this document you'll find information on how to integrate `be` in your curren
 
 Scripts allow developers to trigger arbitrary commands, both shell and Python upon an artist entering a project.
 
+```bash
+$ be in hulk/shot01/animation
+Welcome to shot01, marcus
+$ 
+```
+
 <br>
 <br>
 <br>
 
 ### alias
 
-Aliases enables developers to provide artists with shortcuts to executables relevant to the current project. There are two ways in which you can work with aliases.
+Aliases enables developers to provide artists with shortcuts to executables relevant to the current project.
+
+```bash
+$ be in evasive_cactus/hero/model
+$ app
+Launching designated application for "evasive cactus"..
+```
+
+There are two ways in which you can work with aliases.
 
 - outside in
 - inside out
