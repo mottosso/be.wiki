@@ -46,7 +46,7 @@ There are two ways in which you can work with aliases.
 
 #### outside in
 
-This means to bring your system specifics into the `be.yaml` configuration file.
+The simplest way is to hard-code an alias to a specific executable in your local workstation.
 
 ```yaml
 alias:
