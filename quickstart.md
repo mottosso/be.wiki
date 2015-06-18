@@ -43,3 +43,9 @@ $ echo $BE_PROJECTROOT
 
 ### modifying a template
 
+```bash
+$ nano spiderman/templates.yaml
+$ be in spiderman/peter/modeling --enter
+```
+
+![untitled](https://cloud.githubusercontent.com/assets/2152766/8232367/fdd8f778-15c6-11e5-8adb-c590952d692b.gif)
