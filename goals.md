@@ -11,4 +11,4 @@
 
 ### easy
 
-"easy" means to produce something of value in `<1min` of getting started learning about `be`.
+"easy" means to produce something of value within 1 minute of arriving at the [landing page](https://github.com/mottosso/be).
