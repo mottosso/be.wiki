@@ -7,7 +7,7 @@
 - [[quickstart]]
 - [[tutorial]]
 - [[demos]]
-- [[templates]]
+- [[templates|templates gateway]]
 - [[presets]]
 - [[integration]]
 - [[internal]]
