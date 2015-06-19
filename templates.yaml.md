@@ -15,7 +15,7 @@ shot: "{cwd}/{project}/film/{item}/{task}"
 
 **tokens**
 
-These are the available tokens in a template.
+Also called "replacement fields", these are the available tokens in a template.
 
 ```yaml
 project: The specified project
