@@ -11,4 +11,4 @@
 
 ### easy
 
-"easy" means to produce something of value within less than a minute of getting started learning about `be`.
+"easy" means to produce something of value in `<1min` of getting started learning about `be`.
