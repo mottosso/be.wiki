@@ -12,7 +12,7 @@ Sharing your project definitions not only makes the world a better place, it als
 
 A configuration can be bundled up into a "preset" and the shared. See [be-presets][1] for how to get started creating and sharing your presets.
 
-**See also**
+**see also**
 
 - [Creating and sharing presets][1]
 
