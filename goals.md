@@ -1,6 +1,7 @@
 `be` strives to be:
 
 - easy
+- minimal
 - open source
 - cross-platform
 - a platform for sharing project configurations
