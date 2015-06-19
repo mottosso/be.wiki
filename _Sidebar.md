@@ -8,7 +8,6 @@
 - [[tutorial]]
 - [[demos]]
 - [[templates]]
-- [[fixtures]]
 - [[presets]]
 - [[integration]]
 - [[internal]]
