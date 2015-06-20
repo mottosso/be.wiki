@@ -1,8 +1,11 @@
 ### extended preset access
 
-By default, `be` provides access to presets up to 40 times per hour. If you need more access than that, you'll need to provide `be` with a [GitHub username and token](https://github.com/settings/tokens).
+By default, `be` provides access to presets [up to 60 times per hour][1]. If you need more access than that, you'll need to provide `be` with a [GitHub username and token][2].
 
 Once you have it, store it in your environment, for example.
+
+[1]: https://developer.github.com/v3/#rate-limiting
+[2]: https://github.com/settings/tokens
 
 ```bash
 $ export BE_GITHUB_USERAME=mottosso
