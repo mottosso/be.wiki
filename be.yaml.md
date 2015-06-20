@@ -29,4 +29,9 @@ script:
 # and *before* entering the sub-shell.
 python:
 - print "Hello from Python!"
+- >
+    def greeting():
+        import getpass
+        return "Hello %s" % getpass.getuser().title()
+    print greeting()
 ```
