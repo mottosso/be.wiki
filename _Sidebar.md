@@ -13,6 +13,7 @@
 - [[integration]]
 - [[internal]]
 - [[advanced]]
+- [[history]]
 
 **reference**
 
