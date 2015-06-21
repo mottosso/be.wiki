@@ -3,6 +3,7 @@
 **table of contents**
 
 - [[home]]
+- [[blog]]
 - [[goals]]
 - [[install]]
 - [[quickstart]]
