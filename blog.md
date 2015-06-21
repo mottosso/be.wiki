@@ -1,5 +1,11 @@
 The `be` blog.
 
+<br>
+<br>
+<br>
+
+**topics**
+
 - [[Distributed collaboration with `be` and Dropbox]]
 - [[Working across the globe with `be` and off-site freelancers]]
 
