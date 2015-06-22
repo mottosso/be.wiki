@@ -6,7 +6,7 @@ Templates define a directory layout for each item in your inventory.
 
 ### origin
 
-Templates are plain Python strings passed to the unmodified Python [`template()`][1] function.
+Templates are plain Python strings passed to the unmodified Python [`"".template()`][1] function.
 
 [1]: https://docs.python.org/2/library/string.html#formatstrings
 
