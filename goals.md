@@ -5,7 +5,7 @@
 - open source
 - cross-platform
 - a platform for sharing project configurations
-- (to be docker, but for projects)
+- (docker, but for projects)
 
 <br>
 <br>
