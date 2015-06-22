@@ -1,3 +1,25 @@
+`be` targets different audiences based on it's level of maturity.
+
+Initially, `be` is targeted at:
+
+1. Home users looking to start projects and collaborate remotely.
+2. Free communities, like Blender and it's surrounding ecosystem of projects.
+3. Those who favour quantity over quality, such as Third Floor here in London and similar studios working with pre-vis, which is a growing trend with little infrastructure support (no shotgun or ftrack for those guys, it's too slow).
+4. Schools/students looking to learn from projects with coherent sets of content.
+
+Later, `be` targets:
+
+1. All of the above
+2. Feature film
+3. Web
+4. Music
+
+<br>
+<br>
+<br>
+
+### a story
+
 This is the story of the freelancer on his first day at Studio Omega.
 
 1. `<->` Greetings
