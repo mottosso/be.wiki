@@ -1,20 +1,16 @@
 Templates define a directory layout for each item in your inventory.
 
-<br>
-<br>
-<br>
+**see also**
 
-### origin
+- [[binding|templates-101#binding]]
+
+**origin**
 
 Templates are plain Python strings passed to the unmodified Python [`"".template()`][1] function.
 
 [1]: https://docs.python.org/2/library/string.html#formatstrings
 
-<br>
-<br>
-<br>
-
-### syntax
+**syntax**
 
 ```yaml
 name: pattern
@@ -27,11 +23,7 @@ asset: "{cwd}/{0}/assets/{1}/{2}"
 shot: "{cwd}/{0}/film/{1}/{2}"
 ```
 
-<br>
-<br>
-<br>
-
-### pre-defined replacement fields
+**pre-defined replacement fields**
 
 ```yaml
 cwd: The directory in which you called `be`
@@ -56,11 +48,7 @@ And can be used like this.
 mytemplate: "{cwd}/{0}/{1}/{user}"
 ```
 
-<br>
-<br>
-<br>
-
-### references
+**references**
 
 `be` untangles any replacement field starting with the character `@` before passing the string to `"".format()`
 
