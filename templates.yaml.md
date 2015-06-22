@@ -62,7 +62,7 @@ mytemplate: "{cwd}/{0}/{1}/{user}"
 
 ### references
 
-Using the `@` character causes the templating engine to go look for an existing name within `templates.yaml`.
+`be` untangles any replacement field starting with the character `@` before passing the string to `"".format()`
 
 ```yaml
 PROJECT: "{cwd}/{project}"
@@ -75,3 +75,5 @@ Once read, the resulting pattern for `asset` will look like this.
 ```yaml
 asset: "{cwd}/{project}/assets/{item}/{task}"
 ```
+
+These replacement fields are known as "references".
