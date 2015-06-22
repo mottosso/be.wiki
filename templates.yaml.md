@@ -23,8 +23,8 @@ name: pattern
 **example**
 
 ```yaml
-asset: "{cwd}/{project}/assets/{item}/{task}"
-shot: "{cwd}/{project}/film/{item}/{task}"
+asset: "{cwd}/{0}/assets/{1}/{2}"
+shot: "{cwd}/{0}/film/{1}/{2}"
 ```
 
 <br>
