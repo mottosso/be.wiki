@@ -19,3 +19,13 @@ From the documentation:
 > Format strings contain “replacement fields” surrounded by curly braces {}. Anything that is not contained in braces is considered literal text, which is copied unchanged to the output. 
 
 [1]: https://docs.python.org/2/library/string.html#formatstrings
+
+<br>
+<br>
+<br>
+
+### binding
+
+The way templates are assigned to their corresponding item in the inventory is via their "binding".
+
+![image](https://cloud.githubusercontent.com/assets/2152766/8279861/cac9c338-18cf-11e5-83ef-805a48b9faee.png)
