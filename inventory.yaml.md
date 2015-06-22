@@ -1,5 +1,9 @@
 The items of a project.
 
+**see also**
+
+- [[binding|templates#binding]]
+
 **syntax**
 
 ```yaml
