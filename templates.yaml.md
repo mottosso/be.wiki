@@ -1,6 +1,20 @@
 Templates define a directory layout for each item in your inventory.
 
-**syntax**
+<br>
+<br>
+<br>
+
+### origin
+
+Templates are plain Python strings passed to the unmodified Python [`template()`][1] function.
+
+[1]: https://docs.python.org/2/library/string.html#formatstrings
+
+<br>
+<br>
+<br>
+
+### syntax
 
 ```yaml
 name: pattern
@@ -13,19 +27,40 @@ asset: "{cwd}/{project}/assets/{item}/{task}"
 shot: "{cwd}/{project}/film/{item}/{task}"
 ```
 
-**tokens**
+<br>
+<br>
+<br>
 
-Also called "replacement fields", these are the available tokens in a template.
+### pre-defined replacement fields**
 
 ```yaml
-project: The specified project
-item: The specified item
-task: The specified task
 cwd: The directory in which you called `be`
 user: The currently logged on user
 ```
 
-**references**
+Positional arguments are also passed in.
+
+```bash
+$ be in first second third
+```
+
+```yaml
+{0}: The first positional argument
+{1}: The second positional argument
+{2}: ...
+```
+
+And can be used like this.
+
+```yaml
+mytemplate: "{cwd}/{0}/{1}/{user}"
+```
+
+<br>
+<br>
+<br>
+
+### references
 
 Using the `@` character causes the templating engine to go look for an existing name within `templates.yaml`.
 
