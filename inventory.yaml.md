@@ -2,7 +2,7 @@ The items of a project.
 
 **see also**
 
-- [[binding|templates#binding]]
+- [[binding|templates-101#binding]]
 
 **syntax**
 
