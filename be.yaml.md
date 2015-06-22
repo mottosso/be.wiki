@@ -4,9 +4,9 @@ The per-project configuration of `be`.
 # be stores information in environment variables.
 # Here you can remap to where this information goes.
 redirect:
-    BE_PROJECT: MYPROJECT
-    BE_ITEM: MYITEM
-    BE_TYPE: MYTYPE
+    "{0}": MYPROJECT
+    "{1}": MYITEM
+    "{2}": MYTYPE
     BE_PROJECTROOT: MYPROJECTROOT
     BE_PROJECTSROOT: MYPROJECTSROOT
     BE_DEVELOPMENTDIR: MYDEVELOPMENTDIR
