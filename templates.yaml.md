@@ -31,7 +31,7 @@ shot: "{cwd}/{project}/film/{item}/{task}"
 <br>
 <br>
 
-### pre-defined replacement fields**
+### pre-defined replacement fields
 
 ```yaml
 cwd: The directory in which you called `be`
