@@ -25,7 +25,6 @@
 - [[be.yaml]]
 - [[inventory.yaml]]
 - [[templates.yaml]]
-- [[environment.yaml]]
 
 **aliases**
 
