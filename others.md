@@ -23,6 +23,6 @@ One way of looking at things is to think of your tools as covering as much as po
 These are the exact responsibilities handles by `be`.
 
 - initial directory set-up
-- per-process environment variables
+- per-project environment variables
 
 You leave this to `be`, and `be` leaves all else to your best judgement.
