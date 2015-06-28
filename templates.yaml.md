@@ -48,6 +48,16 @@ And can be used like this.
 mytemplate: "{cwd}/{0}/{1}/{user}"
 ```
 
+**user-defined replacement fields**
+
+Any environment variables prefixed `BE_` is available as a replacement field, such as `BE_MYVARIABLE`.
+
+```yaml
+mytemplate: "{cwd}/{myvariable}/{0}"
+```
+
+The user-defined variable is stripped of it's `BE_`-prefix, and cast to lowercase.
+
 **references**
 
 `be` untangles any replacement field starting with the character `@` before passing the string to `"".format()`
