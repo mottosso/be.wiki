@@ -58,6 +58,8 @@ mytemplate: "{cwd}/{myvariable}/{0}"
 
 The user-defined variable is stripped of it's `BE_`-prefix, and cast to lowercase.
 
+This behaviour also applies to any of `be`'s internal variables, such as `BE_TEMPDIR`, except `BE_DEVELOPMENTDIR` as that would cause a cyclic dependency.
+
 **references**
 
 `be` untangles any replacement field starting with the character `@` before passing the string to `"".format()`
