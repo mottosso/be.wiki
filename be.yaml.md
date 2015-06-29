@@ -12,6 +12,11 @@ redirect:
     BE_DEVELOPMENTDIR: MYDEVELOPMENTDIR
     BE_SCRIPT: MYSCRIPT
 
+# custom environment variables
+environment:
+    MYVARIABLE: "My value"
+    MYPROJECT: "{0}"
+
 # custom aliases on a per-project basis
 alias:
     app: "notepad"
