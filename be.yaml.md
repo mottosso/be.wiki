@@ -4,18 +4,18 @@ The per-project configuration of `be`.
 # be stores information in environment variables.
 # Here you can remap to where this information goes.
 redirect:
-    "{0}": MYPROJECT
-    "{1}": MYITEM
-    "{2}": MYTYPE
     BE_PROJECTROOT: MYPROJECTROOT
     BE_PROJECTSROOT: MYPROJECTSROOT
     BE_DEVELOPMENTDIR: MYDEVELOPMENTDIR
     BE_SCRIPT: MYSCRIPT
 
 # custom environment variables
+# Supports positional arguments, and BE_ environment variables
 environment:
     MYVARIABLE: "My value"
-    MYPROJECT: "{0}"
+    MYPROJECT: "{0}"  # positional
+    PROJECTROOT: "{project}"  # BE_ variable
+    CURRENTUSER: "{user}"
 
 # custom aliases on a per-project basis
 alias:
