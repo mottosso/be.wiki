@@ -12,10 +12,10 @@ redirect:
 # custom environment variables
 # Supports positional arguments, and BE_ environment variables
 environment:
-    MYVARIABLE: "My value"
+    MYVARIABLE: "My value"  # plain
     MYPROJECT: "{0}"  # positional
     PROJECTROOT: "{project}"  # BE_ variable
-    CURRENTUSER: "{user}"
+    CURRENTUSER: "{user}"  # BE_ variable
 
 # custom aliases on a per-project basis
 alias:
