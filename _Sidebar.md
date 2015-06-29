@@ -4,6 +4,7 @@
 
 - [[home]]
 - [[blog]]
+- [[cli]]
 - [[goals]]
 - [[install]]
 - [[quickstart]]
