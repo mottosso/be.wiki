@@ -59,21 +59,3 @@ mytemplate: "{cwd}/{myvariable}/{0}"
 The user-defined variable is stripped of it's `BE_`-prefix, and cast to lowercase.
 
 This behaviour also applies to any of `be`'s internal variables, such as `BE_TEMPDIR`, except `BE_DEVELOPMENTDIR` as that would cause a cyclic dependency.
-
-**references**
-
-`be` untangles any replacement field starting with the character `@` before passing the string to `"".format()`
-
-```yaml
-PROJECT: "{cwd}/{project}"
-asset: "{@PROJECT}/assets/{item}/{task}"
-shot: "{@PROJECT}/film/{item}/{task}"
-```
-
-Once read, the resulting pattern for `asset` will look like this.
-
-```yaml
-asset: "{cwd}/{project}/assets/{item}/{task}"
-```
-
-These replacement fields are known as "references".
