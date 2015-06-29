@@ -6,3 +6,5 @@
 - git bash
 - msys bash
 - cygwin
+
+todo: make table of feature support
