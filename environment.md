@@ -48,3 +48,9 @@ environment:
   MYREFERENCE: "from BE_USER: {user}"
   MYTOPIC: "Topic argument {2}"
 ```
+
+Any variables present prior to running `be`, prefixed with `BE_`, is also available here.
+
+```bash
+$ export BE_MYVARIABLE=myvalue
+```
