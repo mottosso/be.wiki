@@ -31,3 +31,20 @@ BE_ENVIRONMENT: Additional environment variables provided via be.yaml
 ```
 
 - [1] can be overridden by using [[--as|in#--as]]
+
+### access
+
+Any environment variable prefixed `BE_` is accessible in templates and custom environment.
+
+```yaml
+asset: "{cwd}/{0}/{user}"
+```
+
+In this case, `user` is coming from `BE_USER`.
+
+```yaml
+environment:
+  MYVARIABLE: "plain key"
+  MYREFERENCE: "from BE_USER: {user}"
+  MYTOPIC: "Topic argument {2}"
+```
