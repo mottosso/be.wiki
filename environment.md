@@ -35,8 +35,6 @@ BE_PRESETSDIR: Directory in which presets are searched
 BE_ALIASDIR: Directory in which aliases are written
 ```
 
-- [1] can be overridden by using [[--as|in#--as]]
-
 ### access
 
 Any environment variable prefixed `BE_` is accessible in templates and custom environment.
