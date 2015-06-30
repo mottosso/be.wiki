@@ -48,16 +48,3 @@ $ echo $BE_PROJECTROOT
 ### adding to an inventory
 
 ![untitled](https://cloud.githubusercontent.com/assets/2152766/8230733/d9fd08b4-15ba-11e5-8b29-3b50af0c6e40.gif)
-
-<br>
-<br>
-<br>
-
-### modifying a template
-
-```bash
-$ nano spiderman templates.yaml
-$ be in spiderman peter modeling --enter
-```
-
-![untitled](https://cloud.githubusercontent.com/assets/2152766/8232367/fdd8f778-15c6-11e5-8adb-c590952d692b.gif)
