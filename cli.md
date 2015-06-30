@@ -2,6 +2,7 @@
 
 - bash
 - cmd.exe
+- powershell
 - clink
 - git bash
 - msys bash
