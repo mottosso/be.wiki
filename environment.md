@@ -53,4 +53,5 @@ Any variables present prior to running `be`, prefixed with `BE_`, is also availa
 
 ```bash
 $ export BE_MYVARIABLE=myvalue
+$ be ...
 ```
