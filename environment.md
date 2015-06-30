@@ -16,18 +16,23 @@ BE_GITHUB_API_TOKEN: Optional GitHub token
 These are the environment variables `be` writes upon entering a project.
 
 ```yaml
-BE_PROJECT: Name of current project, always the first positional argument
-BE_DEVELOPMENTDIR: Absolute path to current development directory
+BE_PROJECT: First topic, i.e. {0}
 BE_PROJECTROOT: Absolute path to current project
 BE_PROJECTSROOT: Absolute path to where projects are located
-BE_ACTIVE: In an active environment
-BE_USER: Active[1] user
-BE_SCRIPT: Path to script executed when entering a project
-BE_PYTHON: Python command executed when entering a project
-BE_ENTER: Whether or not the development directory was entered
-BE_TEMPDIR: Path to current `be` temporary directory.
-BE_ALIASDIR: Path to where `be` stores its aliases.
-BE_ENVIRONMENT: Additional environment variables provided via be.yaml
+BE_BINDING: Binding between template and item in inventory
+BE_DEVELOPMENTDIR: Absolute path to current development directory
+BE_CWD: Current `be` working directory
+BE_TOPICS: Arguments to `in`
+BE_ACTIVE: 0 or 1, indicates an active be environment
+BE_USER: Current user, overridden with `--as`
+BE_SCRIPT: User-supplied shell script
+BE_PYTHON: User-supplied python script
+BE_ENTER: 0 or 1 depending on whether the topic was entered
+BE_GITHUB_API_TOKEN: Optional GitHub API token
+BE_ENVIRONMENT: Space-separated list of user-added environment variables
+BE_TEMPDIR: Directory in which temporary files are stored
+BE_PRESETSDIR: Directory in which presets are searched
+BE_ALIASDIR: Directory in which aliases are written
 ```
 
 - [1] can be overridden by using [[--as|in#--as]]
