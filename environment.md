@@ -27,6 +27,7 @@ BE_PYTHON: Python command executed when entering a project
 BE_ENTER: Whether or not the development directory was entered
 BE_TEMPDIR: Path to current `be` temporary directory.
 BE_ALIASDIR: Path to where `be` stores its aliases.
+BE_ENVIRONMENT: Additional environment variables provided via be.yaml
 ```
 
 - [1] can be overridden by using [[--as|in#--as]]
