@@ -10,7 +10,8 @@ redirect:
     BE_SCRIPT: MYSCRIPT
 
 # custom environment variables
-# Supports positional arguments, and BE_ environment variables
+# Supports plain values, positional arguments
+# and BE_-prefixed environment variables.
 environment:
     MYVARIABLE: "My value"  # plain
     MYPROJECT: "{0}"  # positional
