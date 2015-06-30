@@ -58,3 +58,5 @@ Any variables present prior to running `be`, prefixed with `BE_`, is also availa
 $ export BE_MYVARIABLE=myvalue
 $ be ...
 ```
+
+See [[be.yaml]] for examples.
