@@ -15,8 +15,8 @@ redirect:
 environment:
     MYVARIABLE: "My value"  # plain
     MYPROJECT: "{0}"  # positional
-    PROJECTROOT: "{project}"  # BE_ variable
-    CURRENTUSER: "{user}"  # BE_ variable
+    PROJECTROOT: "{project}"  # BE_PROJECT
+    CURRENTUSER: "{user}"  # BE_USER
 
 # custom aliases on a per-project basis
 alias:
