@@ -8,7 +8,7 @@ Here's a series of `be` sessions illustrating basic usage.
 
 ```bash
 $ be new ad
-$ be in reminescent_rings/shot1/animation
+$ be in reminescent_rings shot1 animation
 ```
 
 ![](https://cloud.githubusercontent.com/assets/2152766/8229125/ff6498c4-15ab-11e5-93cc-093c453ca3c2.gif)
@@ -32,7 +32,7 @@ $ be
 ### listing an environment
 
 ```bash
-$ be in evasive cactus/shot1/modeling
+$ be in evasive cactus shot1 modeling
 $ be dump
 $ echo $BE_ITEM
 $ echo $BE_PROJECT
@@ -56,8 +56,8 @@ $ echo $BE_PROJECTROOT
 ### modifying a template
 
 ```bash
-$ nano spiderman/templates.yaml
-$ be in spiderman/peter/modeling --enter
+$ nano spiderman templates.yaml
+$ be in spiderman peter modeling --enter
 ```
 
 ![untitled](https://cloud.githubusercontent.com/assets/2152766/8232367/fdd8f778-15c6-11e5-8adb-c590952d692b.gif)
