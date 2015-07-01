@@ -6,6 +6,7 @@
 - [[blog]]
 - [[cli]]
 - [[goals]]
+- [[comparisons]]
 - [[install]]
 - [[quickstart]]
 - [[tutorial]]
