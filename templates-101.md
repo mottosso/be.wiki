@@ -29,3 +29,14 @@ From the documentation:
 The way templates are assigned to their corresponding item in the inventory is via their "binding".
 
 ![image](https://cloud.githubusercontent.com/assets/2152766/8279861/cac9c338-18cf-11e5-83ef-805a48b9faee.png)
+
+<br>
+<br>
+<br>
+
+### comparisons
+
+todo
+
+- compare a template to it's equivalent in lucidity
+- compare a template to it's equivalent in ada
