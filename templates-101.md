@@ -40,6 +40,17 @@ Glance at some of the differences between templates created with other templatin
 
 **An advertisement project**
 
+```bash
+└─ myproject
+    └─ dev
+        ├─ modeling
+        │   └─ characters
+        │       └─ ben
+        └─ rigging
+            └─ characters
+                └─ ben
+```
+
 - [A: lucidity](https://gist.github.com/mottosso/e031a85d5d51c0f104c3)
 - [[B: ada]]
 - [C: be](https://gist.github.com/mottosso/1de35452c99f58df602e)
