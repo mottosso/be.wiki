@@ -4,12 +4,13 @@ These are the environment variables `be` reads upon starting up, all of which ar
 
 ```yaml
 BE_PRESETSDIR: Optional absolute path to presets storage [1]
-BE_GITHUB_USERNAME: Optional GitHub username [2]
-BE_GITHUB_API_TOKEN: Optional GitHub token
+BE_GITHUB_API_TOKEN: Optional GitHub token [2]
+BE_SHELL: Optional absolute path to executable shell [3]
 ```
 
 - [1] Defaults to your home directory, .be/presets
 - [2] See [[extended-preset-access|advanced#extended-preset-access]] for details
+- [3] If no value is provided, the shell is assumed to be the calling process, and relies on the Python module `psutil` which must be present.
 
 ### written environment 
 
