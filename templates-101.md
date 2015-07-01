@@ -36,7 +36,7 @@ The way templates are assigned to their corresponding item in the inventory is v
 
 ### comparisons
 
-todo
+**An advertisement project**
 
-- compare a template to it's equivalent in lucidity
-- compare a template to it's equivalent in ada
+- [A: lucidity](https://gist.github.com/mottosso/e031a85d5d51c0f104c3)
+- [B: be](https://gist.github.com/mottosso/1de35452c99f58df602e)
