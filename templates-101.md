@@ -36,7 +36,22 @@ The way templates are assigned to their corresponding item in the inventory is v
 
 ### comparisons
 
+Glance at some of the differences between templates created with other templating systems.
+
 **An advertisement project**
 
 - [A: lucidity](https://gist.github.com/mottosso/e031a85d5d51c0f104c3)
-- [B: be](https://gist.github.com/mottosso/1de35452c99f58df602e)
+- [[B: ada]]
+- [C: be](https://gist.github.com/mottosso/1de35452c99f58df602e)
+
+**A film project**
+
+- [[A: lucidity]]
+- [[B: ada]]
+- [[C: be]]
+
+**A game project**
+
+- [[A: lucidity]]
+- [[B: ada]]
+- [[C: be]]
