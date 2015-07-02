@@ -6,6 +6,7 @@ The `be` blog.
 
 **topics**
 
+- [Put it on my tab](https://gist.github.com/mottosso/275ce5bd69c74e966d6a)
 - [That's the gist of it](https://gist.github.com/mottosso/9b25f547d5364f050494/edit)
 - [Shots and sequences with `be`](https://gist.github.com/mottosso/2bb4651a05af85711cde)
 - [[Distributed collaboration with `be` and Dropbox]]
