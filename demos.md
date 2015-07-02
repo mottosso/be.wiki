@@ -1,5 +1,7 @@
 Here's a series of `be` sessions illustrating basic usage.
 
+**current syntax is spaces instead of `/`**
+
 <br>
 <br>
 <br>
