@@ -43,3 +43,5 @@ animation rigging modeling
 $ be in spiderman seq01 1000 animation --enter
 $
 ```
+
+- [More](https://gist.github.com/mottosso/275ce5bd69c74e966d6a)
