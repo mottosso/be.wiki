@@ -48,6 +48,8 @@
 
 - [[ftrack|others]]
 - [[shotgun|others]]
+- [[rez]]
+- [[we have something similar]]
 
 **in the wild**
 
