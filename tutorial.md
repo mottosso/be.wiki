@@ -106,11 +106,21 @@ The preset comes with a few items already defined. Feel free to adjust these to 
 
 ```bash
 $ cat templates.yaml
-asset: "{cwd}/{project}/assets/{item}/{task}"
-shot: "{cwd}/{project}/shots/{item}/{task}"
+asset: "{cwd}/{0}/assets/{1}/{2}"
+shot: "{cwd}/{0}/shots/{1}/{2}"
 ```
 
-Each item is then matched to a corresponding template. A template is a string of "tokens" - that is, a name surrounded by curly-brackets `{` and `}`. Each token is assigned a unique value at run-time based on the task you specify.
+Each argument passed to `be in` is mapped to their corresponding position within it's template.
+
+For example.
+
+```bash
+$ be in myproject myasset mytask
+```
+
+Resolves to `/projects/myproject/assets/myasset/mytask`, as `myasset` is an `asset`, as defined in `inventory.yaml`.
+
+This connection between inventory and template is known as a "binding".
 
 <br>
 <br>
@@ -119,7 +129,7 @@ Each item is then matched to a corresponding template. A template is a string of
 ### entering a project
 
 ```bash
-$ be in evasive_cactus/shot1/animation
+$ be in evasive_cactus shot1 animation
 ```
 
 Following this command, `be` will attempt to enter `evasive_cactus` for the given task, in this case `animation` for `shot1`. As this is our first time entering this task, `be` will ask to create a "development directory". That is, a directory for you to save your files.
@@ -134,18 +144,15 @@ This is what the template for `shot1` looks like.
 
 ```yaml
 # before
-shot: "{cwd}/{project}/shots/{item}/{task}"
+shot: "{cwd}/{0}/shots/{1}/{2}"
 
 # after
 shot: "/projects/evasive_cactus/shots/shot1/animation"
 ```
 
-These are the values `be` uses to fill the template in.
+Besides positional arguments, these values are also available to each template.
 
 ```yaml
-project: The specified project
-item: The specified item
-task: The specified task
 cwd: The directory in which you called `be`
 user: The currently logged on user
 ```
