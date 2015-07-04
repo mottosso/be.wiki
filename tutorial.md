@@ -5,7 +5,7 @@ It takes a naive approach to content creation and flips it upside down. Rather t
 A typical use of `be` might looks something like this.
 
 ```bash
-$ be in myproject/myasset/mytask
+$ be in myproject myasset mytask
 ```
 
 At which point you are `in` the project `myproject`, ready to work on `mytask` for `myasset`.
