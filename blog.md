@@ -6,9 +6,14 @@ The `be` blog.
 
 **topics**
 
+`0.3`
+
 - [Put it on my tab](https://gist.github.com/mottosso/275ce5bd69c74e966d6a)
 - [That's the gist of it](https://gist.github.com/mottosso/9b25f547d5364f050494)
 - [Shots and sequences with `be`](https://gist.github.com/mottosso/2bb4651a05af85711cde)
+
+`0.2`
+
 - [[Distributed collaboration with `be` and Dropbox]]
 - [[Working across the globe with `be` and off-site freelancers]]
 - [[Secure content distribution with `be`]]
