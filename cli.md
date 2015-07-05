@@ -1,14 +1,13 @@
 ### supported shells
 
-- bash
-- cmd.exe
-- powershell
-- clink
-- git bash
-- msys bash
-- cygwin
-
-todo: make table of feature support
+| Shell      | Custom environment | Exit    |Tab completion
+|------------|--------------------|---------|---------------
+| bash       | [[Yes]]            | [[Yes]] | [[Yes]]
+| cmd.exe    | [[Yes]]            | [[Yes]] | [[No]]
+| clink      | [[Yes]]            | [[Yes]] | [[No]]
+| powershell | [[Yes]]            | [[Yes]] | [[No]]
+| git bash   | [[Yes]]            | [[Yes]] | [[No]]
+| cygwin bash| [[Yes]]            | [[Yes]] | [[No]]
 
 <br>
 <br>
