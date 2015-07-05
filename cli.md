@@ -2,8 +2,8 @@
 
 |                    | bash     | cmd.exe | clink  | powershell | git bash  | cygwin
 |:-------------------|:--------:|:-------:|:------:|:----------:|:---------:|:----------
-| Custom environment | ![][y]   | ![][y]  | ![][y] | ![][y]     | ![][y]    | ![][y]
-| Enter/Exit         | ![][y]   | ![][y]  | ![][y] | ![][y]     | ![][y]    | ![][y]
+| Custom environment | ![][y]   | ![][y]  | ![][y] | ![][y]     | ![][n]    | ![][y]
+| Enter/Exit         | ![][y]   | ![][y]  | ![][y] | ![][y]     | ![][n]    | ![][y]
 | Tab completion     | ![][y]   | ![][n]  | ![][n] | ![][n]     | ![][n]    | ![][n]
 | List projects      | ![][y]   | ![][y]  | ![][y] | ![][y]     | ![][y]    | ![][y]
 | List inventory     | ![][y]   | ![][y]  | ![][y] | ![][y]     | ![][y]    | ![][y]
