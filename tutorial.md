@@ -5,10 +5,10 @@ It takes a naive approach to content creation and flips it upside down. Rather t
 A typical use of `be` might looks something like this.
 
 ```bash
-$ be in myproject myasset mytask
+$ be in hulk bruce modeling
 ```
 
-At which point you are `in` the project `myproject`, ready to work on `mytask` for `myasset`.
+At which point you are `in` the project `hulk`, ready to work on `modeling` for `bruce`.
 
 A follow up to this command typically involves launching the software you intend on using for this task.
 
@@ -24,7 +24,7 @@ $ photoshop
 
 Artists don't like to mess about with technicalities and convention. But developers depend on it.
 
-`be` is the middleground. It helps developers by having artists transparently embed information about the task they are about to perform. Developers can then use this information to build tools that know of the artists intentions; i.e. tools that are sensitive to the current context.
+`be` is the middle-ground. It helps developers by having artists transparently embed information about the task they are about to perform. Developers can then use this information to build tools that know of the artists intentions; i.e. tools that are sensitive to the current context.
 
 It allows tools to ask questions typically only accessible to the artist him/herself.
 
@@ -64,7 +64,7 @@ $ be new tutorial-project
 
 Following this command, `be` goes out looking on the internet for project presets matching the term "tutorial-project" and creates a project using it.
 
-Presets are tiny collections of `be` configuration files that artists and developers build together and then reuse across similar projects. They can also be shared with the world via the [`be` hub](https://github.com/mottosso/be-presets), a central repository of available presets, which is also where [`tutorial-project`](https://github.com/mottosso/be-tutorial-project) comes from.
+Presets are tiny collections of `be` configuration files that artists and developers build together and then reuse across similar projects. They can also be shared with the world via the [`be` hub](http://be.abstractfactory.io), a central repository of available presets, which is also where [`tutorial-project`](https://github.com/mottosso/be-tutorial-project) lives.
 
 Once complete, it will have created a new directory `evasive_cactus` within your current working directory and applied the preset for you to customise.
 
