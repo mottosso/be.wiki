@@ -1,10 +1,13 @@
 ### supported shells
 
-|                    | bash    | cmd.exe | clink   | powershell | git bash | cygwin
-|--------------------|---------|---------|---------|------------|----------|----------
-| Custom environment | [[Yes]] | [[Yes]] | [[Yes]] | [[Yes]]    | [[Yes]]  | [[Yes]] |
-| Enter/Exit         | [[Yes]] | [[Yes]] | [[Yes]] | [[Yes]]    | [[Yes]]  | [[Yes]] |
-| Tab completion     | [[Yes]] | [[No]]  | [[No]]  | [[No]]     | [[No]]   | [[No]]  |
+|                    | bash     | cmd.exe | clink  | powershell | git bash  | cygwin
+|:-------------------|:--------:|:-------:|:------:|:----------:|:---------:|:----------
+| Custom environment | ![][y]   | ![][y]  | ![][y] | ![][y]     | ![][y]    | ![][y]
+| Enter/Exit         | ![][y]   | ![][y]  | ![][y] | ![][y]     | ![][y]    | ![][y]
+| Tab completion     | ![][y]   | ![][n]  | ![][n] | ![][n]     | ![][n]    | ![][n]
+
+[y]: https://cloud.githubusercontent.com/assets/2152766/8511654/02a739e8-231b-11e5-8cb4-d528a7debd62.png
+[n]: https://cloud.githubusercontent.com/assets/2152766/8511657/14180464-231b-11e5-9655-00504f5fc1f0.png
 
 <br>
 <br>
