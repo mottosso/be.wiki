@@ -1,13 +1,10 @@
 ### supported shells
 
-| Shell      | Custom environment | Exit    |Tab completion
-|------------|--------------------|---------|---------------
-| bash       | [[Yes]]            | [[Yes]] | [[Yes]]
-| cmd.exe    | [[Yes]]            | [[Yes]] | [[No]]
-| clink      | [[Yes]]            | [[Yes]] | [[No]]
-| powershell | [[Yes]]            | [[Yes]] | [[No]]
-| git bash   | [[Yes]]            | [[Yes]] | [[No]]
-| cygwin bash| [[Yes]]            | [[Yes]] | [[No]]
+|                    | bash    | cmd.exe | clink   | powershell | git bash | cygwin
+|--------------------|---------|---------|---------|------------|----------|----------
+| Custom environment | [[Yes]] | [[Yes]] | [[Yes]] | [[Yes]]    | [[Yes]]  | [[Yes]] |
+| Enter/Exit         | [[Yes]] | [[Yes]] | [[Yes]] | [[Yes]]    | [[Yes]]  | [[Yes]] |
+| Tab completion     | [[Yes]] | [[No]]  | [[No]]  | [[No]]     | [[No]]   | [[No]]  |
 
 <br>
 <br>
