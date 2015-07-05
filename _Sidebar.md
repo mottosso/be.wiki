@@ -40,6 +40,7 @@
   - [[ls]]
   - [[dump]]
   - [[update]]
+  - [[activate]]
   - [[preset]]
     - [[ls|preset-ls]]
     - [[find|preset-find]]
