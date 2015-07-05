@@ -5,6 +5,10 @@
 | Custom environment | ![][y]   | ![][y]  | ![][y] | ![][y]     | ![][y]    | ![][y]
 | Enter/Exit         | ![][y]   | ![][y]  | ![][y] | ![][y]     | ![][y]    | ![][y]
 | Tab completion     | ![][y]   | ![][n]  | ![][n] | ![][n]     | ![][n]    | ![][n]
+| List projects      | ![][y]   | ![][y]  | ![][y] | ![][y]     | ![][y]    | ![][y]
+| List inventory     | ![][y]   | ![][y]  | ![][y] | ![][y]     | ![][y]    | ![][y]
+| List template      | ![][y]   | ![][y]  | ![][y] | ![][y]     | ![][y]    | ![][y]
+| Download preset    | ![][y]   | ![][y]  | ![][y] | ![][y]     | ![][y]    | ![][y]
 
 [y]: https://cloud.githubusercontent.com/assets/2152766/8511654/02a739e8-231b-11e5-8cb4-d528a7debd62.png
 [n]: https://cloud.githubusercontent.com/assets/2152766/8511657/14180464-231b-11e5-9655-00504f5fc1f0.png
