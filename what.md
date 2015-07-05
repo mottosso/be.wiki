@@ -1,7 +1,7 @@
 ```
 Usage: be ? [OPTIONS]
 
-  Print current context
+  Print current topics
 
 Options:
   --help  Show this message and exit.
