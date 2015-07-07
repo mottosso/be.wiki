@@ -1,5 +1,7 @@
 ![](https://cloud.githubusercontent.com/assets/2152766/8178025/88473a6c-1402-11e5-80a6-ddc8481815ba.png)
 
+![](https://cloud.githubusercontent.com/assets/2152766/8471653/8bfc0ab0-2092-11e5-935f-5da1f5209e4f.gif)
+
 ### what is `be`?
 
 `be` is a minimal directory and environment management system for creative projects.
