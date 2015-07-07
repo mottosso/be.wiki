@@ -17,6 +17,7 @@ environment:
     MYPROJECT: "{0}"  # positional
     PROJECTROOT: "{project}"  # BE_PROJECT
     CURRENTUSER: "{user}"  # BE_USER
+    MYROOT: "$BE_PROJECTROOT"
 
 # custom aliases on a per-project basis
 alias:
