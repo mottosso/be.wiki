@@ -8,6 +8,7 @@ The `be` blog.
 
 `0.3`
 
+- [Wrap it up with `be`](https://gist.github.com/mottosso/f61321afb227995acbef)
 - [Put it on my tab](https://gist.github.com/mottosso/275ce5bd69c74e966d6a)
 - [That's the gist of it](https://gist.github.com/mottosso/9b25f547d5364f050494)
 - [Shots and sequences with `be`](https://gist.github.com/mottosso/2bb4651a05af85711cde)
