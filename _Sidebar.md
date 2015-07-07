@@ -17,6 +17,11 @@
 - [[advanced]]
 - [[history]]
 
+**contributing**
+
+- [[ways to contribute]]
+- [[style guide]]
+
 **reference**
 
 - [[environment]]
