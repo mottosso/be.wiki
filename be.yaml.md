@@ -1,23 +1,19 @@
 The per-project configuration of `be`.
 
 ```yaml
-# be stores information in environment variables.
-# Here you can remap to where this information goes.
-redirect:
-    BE_PROJECTROOT: MYPROJECTROOT
-    BE_PROJECTSROOT: MYPROJECTSROOT
-    BE_DEVELOPMENTDIR: MYDEVELOPMENTDIR
-    BE_SCRIPT: MYSCRIPT
-
 # custom environment variables
 # Supports plain values, positional arguments
-# and BE_-prefixed environment variables.
+# and BE_-prefixed environment variables,
+# as well as lists which is automatically
+# concatenated into a OS-dependent string
+# of paths
 environment:
     MYVARIABLE: "My value"  # plain
     MYPROJECT: "{0}"  # positional
     PROJECTROOT: "{project}"  # BE_PROJECT
     CURRENTUSER: "{user}"  # BE_USER
     MYROOT: "$BE_PROJECTROOT"
+    MYPATH: ["$PATH", "c:\some\other\path"]
 
 # custom aliases on a per-project basis
 alias:
