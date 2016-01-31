@@ -10,6 +10,8 @@
 | List template      | ![][y]   | ![][y]  | ![][y] | ![][y]     | ![][y]    | ![][y]
 | Download preset    | ![][y]   | ![][y]  | ![][y] | ![][y]     | ![][y]    | ![][y]
 
+On Windows, the most supported version of **bash** is [MSYS2](https://msys2.github.io/).
+
 [y]: https://cloud.githubusercontent.com/assets/2152766/8511654/02a739e8-231b-11e5-8cb4-d528a7debd62.png
 [n]: https://cloud.githubusercontent.com/assets/2152766/8511657/14180464-231b-11e5-9655-00504f5fc1f0.png
 
